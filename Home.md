@@ -33,23 +33,23 @@ Kiln provides a templating mechanism that provides full access to XSLT for creat
 
 Example - basic structure:
 
-<xmtp:root>
-  <xmtp:parent>
-    <xi:include href="base.xml" />
-  </xmtp:parent>
-  <xmtp:child>
-    <xmtp:block name="title">
-      <h3>Title here</h3>
-    </xmtp:block>
-  </xmtp:child>
-</xmtp:root>
+    <xmtp:root>
+        <xmtp:parent>
+            <xi:include href="base.xml" />
+        </xmtp:parent>
+        <xmtp:child>
+            <xmtp:block name="title">
+                <h3>Title here</h3>
+            </xmtp:block>
+        </xmtp:child>
+    </xmtp:root>
 
 Example - Inheriting content:
 
-<xmtp:block name="title">
-  <xmtp:super />                   
-  <h5>Smaller title here</h5>
-</xmtp:block>
+    <xmtp:block name="title">
+        <xmtp:super />                   
+        <h5>Smaller title here</h5>
+    </xmtp:block>
 
 ### Plans
 The development plans for Kiln include amongst other things the integration of Natural Language Processing and text mining processes to auto-annotate the XML content; the integration of Knowledge Representation systems, ontologies, and entity management; a documentation system that generates cross-referenced help pages, including graphical representations, of the various Kiln components and their relationships.
