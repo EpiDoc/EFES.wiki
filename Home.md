@@ -24,7 +24,7 @@ Since it is impossible to predict every eventuality with regards to a project’
 * Templates for common types of pages, such as search and search results, indices, and bibliographies.
 * XSLT for indexing contents for Solr. By default it indexes the full text and all the references to marked up entities.
 
-![Customisation levels of Solr components](https://bitbucket.org/jmvieira/kiln/downloads/Solr.png)
+![Customisation levels of Solr components](https://bitbucket.org/jmvieira/kiln/downloads/solr.png)
 
 Kiln provides native support for multilingual websites, RSS feeds, form processing, and automated navigation such as sitemaps and indexes, but with some customisation can support the publishing of more complex materials with much deeper markup, such as medieval charters, musicological bibliographies, classical inscriptions, biographies, glossaries and so forth.
 
