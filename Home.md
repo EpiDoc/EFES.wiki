@@ -31,23 +31,27 @@ Kiln provides native support for multilingual websites, RSS feeds, form processi
 ### Templates
 Kiln provides a templating mechanism that provides full access to XSLT for creating the output, and an inheritance mechanism. Templates use XSLT as the coding language to create any dynamic content. Template inheritance allows for a final template to be built up of a base skeleton (containing the common structure of the output) and 'descendant' templates that fill in the gaps. In addition to supplying its own content, a block may include the content of the block it is inheriting from.
 
-Example - basic structure:
+Example of basic structure:
 
     <xmtp:root>
         <xmtp:parent>
+            <!-- Extend another template by including it. -->
             <xi:include href="base.xml" />
         </xmtp:parent>
         <xmtp:child>
+            <!-- Override a block defined in an ancestor template. -->
             <xmtp:block name="title">
                 <h3>Title here</h3>
             </xmtp:block>
         </xmtp:child>
     </xmtp:root>
 
-Example - Inheriting content:
+Example of inheriting content:
 
     <xmtp:block name="title">
-        <xmtp:super />                   
+        <!-- Include the parent template's content for this block. -->
+        <xmtp:super />
+        <!-- Add in new content. -->
         <h5>Smaller title here</h5>
     </xmtp:block>
 
