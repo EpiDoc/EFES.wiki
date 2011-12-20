@@ -5,6 +5,7 @@ Kiln is developed and maintained by a team at the Department of Digital Humaniti
 ### Components
 * [Apache Cocoon](http://cocoon.apache.org/2.1/) web development framework for XML processing, built with integrated eXist XML database that can be used for storage, indexing and searching using XPath expressions.
 * [Apache Solr](http://lucene.apache.org/solr/) searching platform for indexing, searching and browsing of contents.
+* [Sesame 2](http://www.openrdf.org/) for storage and querying of RDF data.
 * [Apache Ant](http://ant.apache.org/) build system that has tasks for running the built-in web application server, running the Solr web server, creating a static version of the website, generating a Solr index of all the desired content.
 * [Jetty](http://www.mortbay.org/) web application server for immediate running of Cocoon with automatic refreshing of changes.
 * An XSLT-based templating language that supports inheritance, similar to [Django’s template block system](http://docs.djangoproject.com/en/dev/topics/templates/#template-inheritance).
