@@ -20,6 +20,7 @@ In a production web server context, Kiln integrates with other web publishing to
 Kiln has been developed around the concept of the separation of roles, allowing people with different backgrounds, knowledge and skills to work simultaneously on the same project without overriding each other’s work. The parts of the system used by developers, designers and content editors are distinct; further, the use of a version control system makes it simpler and safer for multiple people with the same role to work independently and cooperatively.
 
 Since it is impossible to predict every eventuality with regards to a project’s specific XML markup, Kiln offers basic output options which cover the functionality and formats (HTML, PDF, etc) common to all websites, together with an extensible framework supporting the development of any custom functionality that is needed. The system provides for a high-level of customisation, beyond the usable and useful defaults, in the following other areas:
+
 * Schematron validation based on, and linked to, encoding guidelines published in ODD.
 * Editorial workflow validation. Kiln provides web-based management pages that allow XML files to be checked for inconsistencies and errors.
 * Templates for common types of pages, such as search and search results, indices, and bibliographies.
