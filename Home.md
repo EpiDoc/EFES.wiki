@@ -12,7 +12,7 @@ Kiln is developed and maintained by a team at the Department of Digital Humaniti
 * Simple Presentation and Interface Library ([SPIL](http://tinyurl.com/7jq3h26)), a set of HTML/CSS/JavaScript building blocks.
 
 ### Architecture
-![Architecture](https://bitbucket.org/jmvieira/kiln/downloads/architecture.png)
+![Architecture](https://bitbucket.org/jmiguelv/kiln/downloads/architecture.png)
 
 In a production web server context, Kiln integrates with other web publishing tools to support images (IIPimage/Djatoka), maps (GeoServer; MapServer; OpenLayers) and other data sources, like relational data (MySQL or other RDBMS).
 
@@ -26,7 +26,7 @@ Since it is impossible to predict every eventuality with regards to a project’
 * Templates for common types of pages, such as search and search results, indices, and bibliographies.
 * XSLT for indexing contents for Solr. By default it indexes the full text and all the references to marked up entities.
 
-![Customisation levels of Solr components](https://bitbucket.org/jmvieira/kiln/downloads/solr.png)
+![Customisation levels of Solr components](https://bitbucket.org/jmiguelv/kiln/downloads/solr.png)
 
 Kiln provides native support for multilingual websites, RSS feeds, form processing, and automated navigation such as sitemaps and indexes, but with some customisation can support the publishing of more complex materials with much deeper markup, such as medieval charters, musicological bibliographies, classical inscriptions, biographies, glossaries and so forth.
 
