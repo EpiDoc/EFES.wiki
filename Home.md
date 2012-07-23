@@ -9,7 +9,7 @@ Kiln is developed and maintained by a team at the Department of Digital Humaniti
 * [Apache Ant](http://ant.apache.org/) build system that has tasks for running the built-in web application server, running the Solr web server, creating a static version of the website, generating a Solr index of all the desired content.
 * [Jetty](http://www.mortbay.org/) web application server for immediate running of Cocoon with automatic refreshing of changes.
 * An XSLT-based templating language that supports inheritance, similar to [Django’s template block system](http://docs.djangoproject.com/en/dev/topics/templates/#template-inheritance).
-* Simple Presentation and Interface Library ([SPIL](http://tinyurl.com/7jq3h26)), a set of HTML/CSS/JavaScript building blocks.
+* Simple Presentation and Interface Library ([SPIL](http://wip.cch.kcl.ac.uk/2011/10/28/you-spiltd-my-code-a-modular-approach-to-creating-web-front-ends/)), a set of HTML/CSS/JavaScript building blocks.
 
 ### Architecture
 ![Architecture](https://bitbucket.org/jmiguelv/kiln/downloads/architecture.png)
@@ -35,6 +35,7 @@ Kiln provides a templating mechanism that provides full access to XSLT for creat
 
 Example of basic structure:
 
+```xml
 <xmtp:root>
 <xmtp:parent>
 <!-- Extend another template by including it. -->
@@ -43,19 +44,22 @@ Example of basic structure:
 <xmtp:child>
 <!-- Override a block defined in an ancestor template. -->
 <xmtp:block name="title">
-<h3>Title here</h3>
+<h1>Title here</h1>
 </xmtp:block>
 </xmtp:child>
 </xmtp:root>
+```
 
 Example of inheriting content:
 
+```xml
 <xmtp:block name="title">
 <!-- Include the parent template's content for this block. -->
 <xmtp:super />
 <!-- Add in new content. -->
-<h5>Smaller title here</h5>
+<h2>Smaller title here</h2>
 </xmtp:block>
+```
 
 ### Plans
 The development plans for Kiln include amongst other things the integration of Natural Language Processing and text mining processes to auto-annotate the XML content; the integration of Knowledge Representation systems, ontologies, and entity management; a documentation system that generates cross-referenced help pages, including graphical representations, of the various Kiln components and their relationships.
