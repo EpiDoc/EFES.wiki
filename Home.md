@@ -35,27 +35,27 @@ Kiln provides a templating mechanism that provides full access to XSLT for creat
 
 Example of basic structure:
 
-    <xmtp:root>
-        <xmtp:parent>
-            <!-- Extend another template by including it. -->
-            <xi:include href="base.xml" />
-        </xmtp:parent>
-        <xmtp:child>
-            <!-- Override a block defined in an ancestor template. -->
-            <xmtp:block name="title">
-                <h3>Title here</h3>
-            </xmtp:block>
-        </xmtp:child>
-    </xmtp:root>
+<xmtp:root>
+<xmtp:parent>
+<!-- Extend another template by including it. -->
+<xi:include href="base.xml" />
+</xmtp:parent>
+<xmtp:child>
+<!-- Override a block defined in an ancestor template. -->
+<xmtp:block name="title">
+<h3>Title here</h3>
+</xmtp:block>
+</xmtp:child>
+</xmtp:root>
 
 Example of inheriting content:
 
-    <xmtp:block name="title">
-        <!-- Include the parent template's content for this block. -->
-        <xmtp:super />
-        <!-- Add in new content. -->
-        <h5>Smaller title here</h5>
-    </xmtp:block>
+<xmtp:block name="title">
+<!-- Include the parent template's content for this block. -->
+<xmtp:super />
+<!-- Add in new content. -->
+<h5>Smaller title here</h5>
+</xmtp:block>
 
 ### Plans
 The development plans for Kiln include amongst other things the integration of Natural Language Processing and text mining processes to auto-annotate the XML content; the integration of Knowledge Representation systems, ontologies, and entity management; a documentation system that generates cross-referenced help pages, including graphical representations, of the various Kiln components and their relationships.
