@@ -1,7 +1,9 @@
+Kiln is a tool for building and deploying websites whose source content is primarily in XML.
+
 # Requirements
 Java 1.5+, untested with Java 1.7
 
-# Getting Started
+# Quickstart
 1. Clone or download Kiln
 1. On a Terminal window go to the directory where Kiln is installed,
    from here on KILN_HOME
