@@ -14,4 +14,5 @@ The basic, highest-altitude spec for EFES...
  * object type
  * date
  * etc. etc.etc.
-* 
+* faceted browse interface on EpiDoc features (as above)
+* search interface with philological features
