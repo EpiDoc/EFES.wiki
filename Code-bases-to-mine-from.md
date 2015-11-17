@@ -5,6 +5,7 @@ Potential OSS code-bases to mine from for EFES development...
  * IOSPE
  * InsLib
 * Papyrological Navigator
+ * non-lemmatized indexer
 * EAGLE
  * vocabulary URI matcher
  * Biblio -> Zotero
