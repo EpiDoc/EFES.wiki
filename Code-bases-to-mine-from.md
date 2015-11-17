@@ -13,4 +13,5 @@ Potential OSS code-bases to mine from for EFES development...
  * I don't think conversion XSLT can be of much use. they are here: https://github.com/EAGLE-BPN/epidocupconversion/tree/master/allinone
 * USEP?
 * Perseids?
-* etc.
+* images management? 
+* Leiden+ (for the future) https://github.com/fmcc/LeidenPlusEditor
