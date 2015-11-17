@@ -1,9 +1,15 @@
 Potential OSS code-bases to mine from for EFES development...
 
 * EpiDoc Example XSLT
-* London Kiln projects
- * IOSPE
- * InsLib
+ * edition structure
+ * editorial/diplomatic/verse views
+ * parametrized Leiden/other features
+* London Kiln projects (IOSPE/InsLib)
+ * parallel edition views -> esp. simplified XML view
+ * indexing code
+ * initial faceted browse with EpiDoc features
+ * date slider
+ * prosopography -> SNAP outline
 * Papyrological Navigator
  * non-lemmatized indexer
 * EAGLE
