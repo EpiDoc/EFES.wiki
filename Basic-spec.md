@@ -16,3 +16,4 @@ The basic, highest-altitude spec for EFES...
  * etc. etc.etc.
 * faceted browse interface on EpiDoc features (as above)
 * search interface with philological features
+* easy user customization options (form/xml template/xslt?)
