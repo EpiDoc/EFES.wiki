@@ -18,7 +18,7 @@ The basic, highest-altitude spec for EFES...
 * search interface with philological features
 * easy user customization options (form/xml template/xslt?)
 
-(email to Jamie:
+(from email to Jamie:
  * index on specific features (material, object type, personal names, place names, abbreviations);
  * faceted browse on some of the same features;
  * both the above based on some pre-baked authority lists and/or online vocabularies and ontologies;
