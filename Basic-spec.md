@@ -16,6 +16,7 @@ The basic, highest-altitude spec for EFES...
  * etc. etc.etc.
 * faceted browse interface on EpiDoc features (as above)
 * search interface with philological features
+* specific RDF export from some of these authority lists/indices in formats such as LAWD, Pelagios and SNAPDRGN;
 * easy user customization options (form/xml template/xslt?)
 
 (from email to Jamie:
