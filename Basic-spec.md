@@ -16,6 +16,7 @@ The basic, highest-altitude spec for EFES...
  * object type
  * date
  * etc. etc.etc.
+* all indices (except words) has a local vocabulary, which *may* refer to an external vocab (e.g. EAGLE)
 * faceted browse interface on EpiDoc features (as above)
 * search interface with philological features
 * specific RDF export from some of these authority lists/indices in formats such as LAWD, Pelagios and SNAPDRGN;
