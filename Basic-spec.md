@@ -5,6 +5,8 @@ The basic, highest-altitude spec for EFES...
 * List all files by title/number
 * Basic EpiDoc indices of all files (as applicable):
  * Greek/Latin words
+   * lemmatization — word tags (IOSPE-style)
+   * lemmatization — tokenize+morpheus (PN-style)
  * personal names
  * place names
  * people
