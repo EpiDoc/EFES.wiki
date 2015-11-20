@@ -14,4 +14,4 @@ Work packages for the EFES project are listed below:
 
 5. RDF export of data according to the important ontologies for classical materials, including LAWD, Pelagios and SNAP:DRGN.
 
-6. A textual search interface, fully equipped with philological and semantic search features, such as lemmatised search, complex diacritic handling, ipsissima verba, etc.
+6. A textual search interface, fully equipped with philological and semantic search features, such as lemmatised search, complex diacritic handling, restricting results to ipsissima verba, etc.
