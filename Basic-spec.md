@@ -21,3 +21,17 @@ The basic, highest-altitude spec for EFES...
 * search interface with philological features
 * specific RDF export from some of these authority lists/indices in formats such as LAWD, Pelagios and SNAPDRGN;
 * easy user customization options (form/xml template/xslt?)
+
+--
+Suggestions (EM)
+* Foundation update (v6)
+* Documentation of the changes mades with regard to Kiln
+* Documentation and proposed workflow for easy updating of the components as new version come out
+  * CSS Foundation
+  * Tomcat
+  * Cocoon
+  * Solr
+  * other ?
+* Bootstrap version (in addition to foundation?)
+
+
