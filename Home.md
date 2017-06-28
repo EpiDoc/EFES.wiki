@@ -13,3 +13,8 @@ This platform will be based on existing tools (e.g. [Kiln](https://github.com/kc
  * Gabriel Bodard (PI), Reader in Digital Classics, Institute of Classical Studies, University of London
  * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform
  * Polina Yordanova, Sofia, Bulgaria, who will coordinate the design, specification, and user documentation
+
+#### Training events
+
+ * London, UK, September 2017 (date to be confirmed)
+ * Sofia, Bulgaria, November 2017 (date to be confirmed)
