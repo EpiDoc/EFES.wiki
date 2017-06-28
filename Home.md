@@ -1,3 +1,15 @@
-For the moment this is the wiki for defining the specification (hereafter "spec") for the EFES toolset. Once we have a functioning codebase, this will become the basis for a documentation and support site, but we're not there yet.
+**EpiDoc Front-End Services** (EFES) will be a free, easy to use, highly customisable platform for the online publication of ancient texts in [EpiDoc XML](http://epidoc.sf.net/), allowing the creation of multiple indices, search and browse interface, geographical visualisation, and integration with linked open data.
 
-The best starting point for looking at specs for EFES is the [Basic-spec](Basic-spec) page, or if you're more interested in the general idea than the technical stuff, the [Project summary](Project-summary).
+This platform will be based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh/kiln); [IOSPE](http://iospe.kcl.ac.uk/); [Papyri.info](http://papyri.info/)) and input from scholars involved in some of the leading digital epigraphy projects from Europe and USA. One of the project's key aims is that the specialized features can be selected from and deployed by a non-specialist user, to which end we are writing detailed documentation and offering training in the use of the tool. The flexibility that comes with this customisation will also help reduce the artificial barriers between the study of ancient cultures of the Mediterranean and the rest of the world, and this expansion into new areas will in turn lead to further developments in the EpiDoc standard itself.
+
+#### Documentation
+
+ * [User documentation home]
+ * [Technical documentation home]
+ * Ongoing development and workplan ([Issues](https://github.com/EpiDoc/EFES/issues))
+
+#### Project Team
+
+ * Gabriel Bodard (PI), Reader in Digital Classics, Institute of Classical Studies, University of London
+ * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform
+ * Polina Yordanova, Sofia, Bulgaria, who will coordinate the design, specification, and user documentation
