@@ -4,8 +4,8 @@ This platform will be based on existing tools (e.g. [Kiln](https://github.com/kc
 
 #### Documentation
 
- * [User documentation home]
- * [Technical documentation home]
+ * [User documentation home](https://github.com/EpiDoc/EFES/wiki/User-documentation-home)
+ * [Technical documentation home](https://github.com/EpiDoc/EFES/wiki/Technical-documentation-home)
  * Ongoing development and workplan ([Issues](https://github.com/EpiDoc/EFES/issues))
 
 #### Project Team
