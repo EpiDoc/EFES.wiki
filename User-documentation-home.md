@@ -10,3 +10,7 @@ EFES is designed to be easy to deploy by an epigraphist, papyrologist or histori
 ## Adding your EpiDoc XML files to EFES
 
 Simply place the XML files (with .xml extension) in webapps/ROOT/content/xml/epidoc/ (creating that directory if necessary).
+
+## Configuring EpiDoc XML display
+
+EFES uses the Epidoc example XSLT for HTML display, which can be configured using the epidoc-* global variables in webapps/ROOT/sitemaps/config.xmap.
