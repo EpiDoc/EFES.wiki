@@ -6,3 +6,7 @@ EFES is designed to be easy to deploy by an epigraphist, papyrologist or histori
  * Adding your EpiDoc XML files to EFES
  * Using the epigraphic indices
  * Using the search interface
+
+## Adding your EpiDoc XML files to EFES
+
+Simply place the XML files (with .xml extension) in webapps/ROOT/content/xml/epidoc/ (creating that directory if necessary).
