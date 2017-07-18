@@ -3,7 +3,7 @@ The basic, highest-altitude spec for EFES...
 * Default display of EpiDoc pages (using [Example XSLT](https://sourceforge.net/p/epidoc/wiki/Stylesheets/))
  * parameterized edition styles/leiden styles/etc.
 * List all files by title/number
-* Basic EpiDoc indices of all files (as applicable):
+* [Basic EpiDoc indices](https://github.com/EpiDoc/EFES/wiki/Indices-spec) of all files (as applicable):
  * Greek/Latin words
     * lemmatization — word tags (IOSPE-style)
     * lemmatization — tokenize+morpheus (PN-style)
