@@ -16,6 +16,9 @@ Do specific indices have further requirements? IOSPE has tei:num indexed alongsi
 
 Each item needs to have its language indexed.
 
+
+In addition to the actual index, each index needs some or all of: title, introduction/preamble, notes etc. This metadata is stored in a TEI file in content/xml/indices/. Information about indices of EpiDoc content lives in the file epidoc.xml; similarly, information about indices of TEI content goes in tei.xml. 
+
 ### Minimal Solr footprint
 
 IOSPE's Solr index is large and cumbersome to work with (in terms of time taken to index and the need for a special script), and EFES should try to avoid that. One possibility is to make the documents harvested for the user-indices more efficient, by grouping every instance for an item as multiple values within a single doc. This requires encoding all of the information for an instance into a single value (easily doable for identifier, text part number, line number, and restoration state). It does however preclude facetting on these indices.
@@ -29,4 +32,3 @@ See https://github.com/EpiDoc/EFES/issues/32
 As noted in the section above, facetting is not available if the Solr index is improved by grouping all instances of the same term in a single doc.
 
 ## Specification
-
