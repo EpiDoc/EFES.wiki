@@ -17,7 +17,7 @@ Do specific indices have further requirements? IOSPE has tei:num indexed alongsi
 Each item needs to have its language indexed.
 
 
-In addition to the actual index, each index needs some or all of: title, introduction/preamble, notes etc. This metadata is stored in a TEI file in content/xml/indices/. Information about indices of EpiDoc content lives in the file epidoc.xml; similarly, information about indices of TEI content goes in tei.xml. 
+In addition to the actual index, each index needs some or all of: title, introduction/preamble, notes etc. This metadata is stored in a TEI file in content/xml/indices/. Information about indices of EpiDoc content lives in the file epidoc.xml; similarly, information about indices of TEI content goes in tei.xml. Each index goes into a top level div, titles are represented in headings. Any notes go into a subdiv that can be further structured. The notes by default are rendered at the top of the index. 
 
 ### Minimal Solr footprint
 
