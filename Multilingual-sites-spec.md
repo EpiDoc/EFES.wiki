@@ -7,3 +7,7 @@ Every public EFES URL will be of the form `/<language code>/**`. The admin and C
 ## Template/XSLT Text content translation
 
 EFES will make use of Cocoon's [I18n Transformer](https://cocoon.apache.org/2.1/userdocs/i18nTransformer.html) to handle providing content in appropriate languages, for that content that is part of a template or XSLT (and not from a TEI or EpiDoc document).
+
+## Authority List Names
+
+Authority lists must supply language markup for the terms they use, as the query of the RDF to fetch an appropriate term will use the URL's language code in the query.
