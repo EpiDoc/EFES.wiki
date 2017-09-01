@@ -17,5 +17,9 @@ This platform will be based on existing tools (e.g. [Kiln](https://github.com/kc
 
 #### Training events
 
- * London, UK, September 2017 (date to be confirmed)
- * Sofia, Bulgaria, November 2017 (date to be confirmed)
+ * London, UK, September 25-29, 2017 (fully booked)
+ * Sofia, Bulgaria, Oct 30-Nov 3, 2017 
+
+#### News
+
+ * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
