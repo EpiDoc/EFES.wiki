@@ -2,7 +2,7 @@ This site will be the home of user documentation of the EFES platform.
 
 EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. We will add documentation and tutorials to this site, including:
 
- * Installing EFES for the first time
+ * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * Adding your EpiDoc XML files to EFES
  * Using the epigraphic indices
  * Using the search interface
