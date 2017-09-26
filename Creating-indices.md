@@ -8,12 +8,12 @@ In the end we need to reindex our inscriptions in order to extract and store the
 
 Here’s the whole process step by step:
 
-Epidoc.xml - create a new <div> with an id for the index. Its child should be a <div type=”headings”> containing a list of <item> elements - the headings of our columns.
-Create a stylesheet epidoc-*-index-to-solr.xsl in webapps/ROOT/stylesheets/solr by copying an existing one and changing the relevant bits.
-If it requires extra fields, we define them in webapps/solr/conf/schema.xml
-If you’ve changed anything in schema.xml - Restart EFES!!!
-Create a new template in webapps/ROOT/assets/templates and name it index-epidoc-*.xml. This should be an identical copy of an existing one.
-If we have added extra fields in the schema.xml, we need to enrich indices.xsl 
-Reindex through Admin. 
+1. Epidoc.xml - create a new <div> with an id for the index. Its child should be a ```<div type=”headings”>``` containing a list of <item> elements - the headings of our columns.
+2. Create a stylesheet epidoc-*-index-to-solr.xsl in webapps/ROOT/stylesheets/solr by copying an existing one and changing the relevant bits.
+- If it requires extra fields, we define them in webapps/solr/conf/schema.xml
+- If you’ve changed anything in schema.xml - Restart EFES!!!
+3. Create a new template in webapps/ROOT/assets/templates and name it index-epidoc-*.xml. This should be an identical copy of an existing one.
+- If we have added extra fields in the schema.xml, we need to enrich indices.xsl 
+4. Reindex through Admin. 
 
 It is important to remember that sometimes caching causes problems. We can check whether our indexing has gone fine by supplying the url in the browser with “?cocoon-view=content”. This will show us whether we are getting the information that we’ve indexed from solr. If so, probably there is a problem with the displaying part. We can go around this by changing the timestamp on the imported stylesheet indices-epidoc.xsl - add and remove a space and save it again and this should resolve the problem.
