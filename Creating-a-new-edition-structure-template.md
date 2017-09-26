@@ -1,9 +1,9 @@
-There are 5 steps you need to make in order to create your own edition structure:
+The simplest way to create a new edition structure template will be to duplicate and rename an existing template—choose one that is close to your desired result, and customize it as needed. The following process assumes you are working from a duplicated copy, using the existing template **oldname** and creating your own template **newname**.
 
-1. Create a template in webapps/ROOT/assets/templates/ by making a copy of an existing one that you find to be the closest to what you want to achieve. Rename it following the pattern for epidoc templates - epidoc-*.xml and in it change all references from old name to new name.
-2. In webapps/ROOT/kiln/stylesheets/epidoc copy one of the htm-tpl-struct-*.xsl and change the name to include your new template name and within that file change all instances of old name to new name.
-3. In the same folder open start-edition.xsl and in it copy the xsl:include to point to your new stylesheet name.
-4. Still in the same file duplicate one of the tests changing its name to our new edition structure name and adding a call template to it - e.g. ```<xsl:call-template name="*-structure">``` and copy all of its params as well.
-5. In config.xmap in webapps/ROOT/sitemaps/ change the ```<epidoc-edn-structure>```'s content to your new template name.
+1. Find the existing XML templates in `webapps/ROOT/assets/templates/`. Make a copy of **epidoc-oldname.xml** and rename it to **epidoc-newname.xml**. Open this file, and change all references within (in parameter names etc.) from **oldname** to **newname**.
+1. Find the existing XSLT templates in `webapps/ROOT/kiln/stylesheets/epidoc`, make a copy one of **htm-tpl-struct-oldname.xsl**, and rename it to **htm-tpl-struct-newname.xsl**. Open this file, and again change all references within (in template names etc.) from **oldname** to **newname**.
+1. In the same folder open start-edition.xsl; in the list of `<xsl:include>` elements, create a new element to include your new stylesheet: `<xsl:include href="htm-tpl-struct-newname.xsl"/>`.
+1. Still in start-edition.xsl, duplicate one of the `<xsl:when>` tests, including all of the xsl:parameters within it, testing for your new parameter value `<xsl:when test="$edn-structure='newname'">` and calling on the new template that you created (in 2. above) `<xsl:call-template name="newname-structure">`.
+1. Finally, in config.xmap (in webapps/ROOT/sitemaps) change the content of `<epidoc-edn-structure>` to your new template name "newname".
 
-You can now edit your new stylesheet to make any changes you want to have in there.
+You may now customize your new stylesheet to make any changes to the edition structure for your project.
