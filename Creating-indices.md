@@ -8,7 +8,7 @@ In the end we need to reindex our inscriptions in order to extract and store the
 
 Here’s the whole process step by step:
 
-1. Epidoc.xml - create a new <div> with an id for the index. Its child should be a ```<div type=”headings”>``` containing a list of <item> elements - the headings of our columns.
+1. Epidoc.xml - create a new `<div>` with an id for the index. Its child should be a ```<div type=”headings”>``` containing a list of <item> elements - the headings of our columns.
 2. Create a stylesheet epidoc-*-index-to-solr.xsl in webapps/ROOT/stylesheets/solr by copying an existing one and changing the relevant bits.
 If it requires extra fields, we define them in webapps/solr/conf/schema.xml
 If you’ve changed anything in schema.xml - Restart EFES!!!
