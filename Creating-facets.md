@@ -1,3 +1,24 @@
+Facets allow us to do complex searches on our data using filters that group the inscriptions by a certain feature (such as the origin, support material etc.). By applying multiple filters we can narrow down the results we get from our search and thus quickly find what we're looking for.
+
+EFES comes with the following facets already created:
+* Author
+* Publication date
+* Found provenance
+* Mentioned people
+* Mentioned places
+* Place of origin
+* Source repository
+* Support material
+* Support object - type
+
+These facets are listed in the file **facet_query.xml** in **webapps/ROOT/assets/queries/solr/**.
+
+# Removing facets
+
+If you would like to remove any of the existing facets, you could simply comment out or delete the ```<facet.field>``` element containing the facet from **facet_query.xml** in **webapps/ROOT/assets/queries/solr/**.
+
+# Creating facets
+
 Here are the steps you need to follow when creating a new facet (a more detailed explanation of each page can be found further down the page):
 1. Inspect the encoding of your inscription for the precise markup representing the data you want to include in your facets;
 1. **Schema.xml** in webapps/solr/conf/ — define a new field for indexing;
