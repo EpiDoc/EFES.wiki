@@ -5,8 +5,11 @@ Here is a list of the steps you need to follow if you want to supply a translati
 
 
 In main.xmap in the mapmatches for all of the public URLs the last step before serializing is a call to the i18n transformer that Cocoon uses:
-        ```<map:transform type="i18n">```
-          <map:parameter name="locale" value="{1}" />
-        </map:transform>. 
 
-This allows us to provide a translation for every text which is within an ```<i18n:text>``` element with an i18n:key attribute. Keys are defined and given content in the messages_*.xml files in webappps/ROOT/assets/translations. There should be one such file per language and all translations for all headers, menu items, text etc. are defined in each of them. When you first download the EFES package, of the provided templates and menus, only assets/templates/home.xml and assets/menu/main.xml have partial i18n markup; this must be added where appropriate. 
+    
+     <map:transform type="i18n">
+        <map:parameter name="locale" value="{1}" />
+     </map:transform>
+  
+
+This allows us to provide a translation for every text which is within an ```<i18n:text>``` element with an _i18n:key_ attribute. Keys are defined and given content in the messages_*.xml files in **webappps/ROOT/assets/translations**. There should be one such file per language and all translations for all headers, menu items, text etc. are defined in each of them. When you first download the EFES package, of the provided templates and menus, only assets/templates/home.xml and assets/menu/main.xml have partial i18n markup; this must be added where appropriate. 
