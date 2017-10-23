@@ -12,5 +12,6 @@ Content images (such as photos of the inscriptions) are stored in **webapps/ROOT
          </graphic>
       </surface>
     </facsimile>
- 
+ ```
+
 Note that the file extension jpg should be explicitly provided, otherwise an error will occur. 
