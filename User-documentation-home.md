@@ -3,9 +3,12 @@ This site will be the home of user documentation of the EFES platform.
 EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. We will add documentation and tutorials to this site, including:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
- * Adding your EpiDoc XML files to EFES
- * Using the epigraphic indices
- * Using the search interface
+ * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices)
+ * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Facets)
+ * [Managing multilingual sites](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites----adding-translations)
+ * [Adding images](https://github.com/EpiDoc/EFES/wiki/Images)
+ * [Creating an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository)
+ * Managing vocabularies and authority lists (to be added).
 
 ## Adding your EpiDoc XML files to EFES
 
