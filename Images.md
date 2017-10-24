@@ -1,8 +1,18 @@
 The images we usually want to include in our project can be two types -- content images and site images.
 
-Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**. They must be referenced in a mapmatch in **kiln/sitemaps/assets.xmap** (...)
+Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**, and the pipelines in ``kiln/sitemaps/assets.xmap`` used. In a template, for example::
 
-Content images (such as photos of the inscriptions) are stored in **webapps/ROOT/content/images/**. Currently EFES only supports jpg for the content images. They need to be referenced in the EpiDoc xml files in a _url_ attribute in <graphic> within a <facsimile>. Here's an example:
+   ```xml
+   <img src="{$kiln:assets-path}/images/logo.jpg" alt="My Favourite Sponsor" />
+   ```
+
+Kiln can support any image file type, since no processing is done to
+the files. The pipelines simply transmit the files with an appropriate
+MIME type. Pipelines exist for GIF, JPEG, and PNG images; others are
+easily added, to ``sitemaps/main.xmap`` and/or
+``kiln/sitemaps/assets.xmap``.
+
+Content images (such as photos of the inscriptions) are stored in **webapps/ROOT/content/images/**. Currently EFES only supports jpg for the content images. They need to be referenced in the EpiDoc xml files in a _url_ attribute in ```<graphic>``` within a ```<facsimile>```. Here's an example:
    ``` xml
     <facsimile>
       <surface>
