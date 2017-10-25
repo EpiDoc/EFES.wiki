@@ -1,6 +1,6 @@
 The images we usually want to include in our project can be two types -- content images and site images.
 
-Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**, and the pipelines in ``kiln/sitemaps/assets.xmap`` used. In a template, for example::
+Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**, and the pipelines in are ``kiln/sitemaps/assets.xmap`` used. In a template, for example::
 
    ```xml
    <img src="{$kiln:assets-path}/images/logo.jpg" alt="My Favourite Sponsor" />
@@ -12,7 +12,7 @@ MIME type. Pipelines exist for GIF, JPEG, and PNG images; others are
 easily added, to ``sitemaps/main.xmap`` and/or
 ``kiln/sitemaps/assets.xmap``.
 
-Content images (such as photos of the inscriptions) are stored in **webapps/ROOT/content/images/**. Currently EFES only supports jpg for the content images. They need to be referenced in the EpiDoc xml files in a _url_ attribute in ```<graphic>``` within a ```<facsimile>```. Here's an example:
+Content images (such as photos of the inscriptions) are stored in **webapps/ROOT/content/images/**.  They need to be referenced in the EpiDoc xml files in a _url_ attribute in ```<graphic>``` within a ```<facsimile>```. Here's an example:
    ``` xml
     <facsimile>
       <surface>
@@ -25,3 +25,6 @@ Content images (such as photos of the inscriptions) are stored in **webapps/ROOT
  ```
 
 Note that the file extension jpg should be explicitly provided, otherwise an error will occur. 
+
+The EpiDoc XSLT transforms the xml markup into html that has an image element referencing the thumbnail resource which is a link to the full image. The thumbnail image is automatically generated from a pipeline in main.xmap that only works with jpegs. If you want to use another file format you need to change the generate the thumbnails yourself.
+
