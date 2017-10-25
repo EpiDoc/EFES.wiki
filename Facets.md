@@ -21,16 +21,16 @@ These are the steps you need to follow when creating a new facet:
 1. Inspect the encoding of your inscription for the precise markup representing the data you want to include in your facets;
 1. In webapps/solr/conf/**schema.xml** define a new field for indexing.
 1. **RESTART EFES**.
-1. In **tei-to-solr.xsl** — **NOT kiln core**, but the one in **webapps/ROOT/stylesheets/solr** — open the empty <extra_field> and within it put the <xsl:call-template> (don't forget to name and match!).
+1. In **tei-to-solr.xsl** — **NOT kiln core**, but the one in **webapps/ROOT/stylesheets/solr** — open the empty ```<extra_field>``` and within it put the ```<xsl:call-template>``` (don't forget to name and match!).
 1. **Index through Admin**.
-1. In webapps/ROOT/assets/queries/solr/**facet_query.xml** create a new <facet.field>
-1. When using authority files, add the new field name in <rdf-facet-lookup-fields> in webapps/ROOT/sitemaps/**config.xmap** (c. line 70).
+1. In webapps/ROOT/assets/queries/solr/**facet_query.xml** create a new ```<facet.field>```.
+1. When using authority files, add the new field name in ```<rdf-facet-lookup-fields>``` in webapps/ROOT/sitemaps/**config.xmap** (c. line 70).
 1. Change **authority-to-rdf.xsl** _if_ the markup hasn’t been already harvested before.
 
 
 Here are all the steps explained in detail:
 
-1. **Decide on the facet you want to create and determine the XML markup that is used to identify the elements in that category.** Let's assume we want to create a new facet with the category of inscriptions. In our sample IOSPE files this information is in a _corresp_ attribute within a `<summary>` element.
+1. **Decide on the facet you want to create and determine the XML markup that is used to identify the elements in that category.** Let's assume we want to create a new facet with the category of 'inscriptions'. In our sample IOSPE files this information is in a @corresp attribute within a ```<summary>``` element.
 1. **schema.xml** — you need to change Solr's schema and create a new field for storing your data. This file lives in **webapps/solr/conf/** and the list of fields in it starts at approximately line 111. Make a copy of any existing field and change the values of the attributes if needed. For the inscription category we will need to create the following field:
 `<field name="inscription_category" required="false" indexed="true" multiValued="true" stored="true" type="string"/>` 
 Here is a short description of each attribute's purpose and possible values:
