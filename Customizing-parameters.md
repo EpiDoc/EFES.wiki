@@ -1,0 +1,1 @@
+The parameters for the display of editions are customized in the **config.xmap** sitemap that lives in **webapps/ROOT/sitemaps**. This is done by changing the values of the epidoc-related variables (c. line 80 in the file). A list of all possible values can be found in webapps/ROOT/kiln/stylesheets/epidoc/README.txt.
