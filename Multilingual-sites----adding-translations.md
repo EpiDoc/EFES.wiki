@@ -1,7 +1,7 @@
 Here is a list of the steps you need to follow if you want to supply a translation (more detailed explanation below):
 1. Supply an ```<i18n:text>``` element around every piece of text that you want to have a translation of. This element should contain an attribute i18n:key the value of which should be something short and unique but descriptive of the element's content.
 1. Define the i18n:key in the list of keys along with its translation in each language's message file (```messages_*.xml```) in webapps/ROOT/assets/translations.
-1. Note that the content of the key defined in ```messages_*.xml``` has priority over the content of the ```<i18n:text>``` element. This holds true also when the ```<i18n:text>``` element containing the key is empty. It is still a good practice to leave some content in the default language within the element for human readability.
+1. Note that the content of the key defined in ```messages_*.xml``` has priority over the content of the ```<i18n:text>``` element. This holds true also when the ```<i18n:text>``` element containing the key is empty. It is good practice to leave some content in the default language within the element for human readability.
 
 
 In main.xmap in the map:matches for all of the public URLs the last step before serializing is a call to the i18n transformer that Cocoon uses:
