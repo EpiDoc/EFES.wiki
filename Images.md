@@ -1,6 +1,6 @@
 The images we usually want to include in our project can be two types — content images and site images.
 
-Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**, and the pipelines in are ``kiln/sitemaps/assets.xmap`` used. In a template, for example::
+Site images are part of the site design (such as logos etc.) and are stored in **webapps/ROOT/assets/images/**, and the pipelines used are in ``kiln/sitemaps/assets.xmap``. In a template, for example::
 
    ```xml
    <img src="{$kiln:assets-path}/images/logo.jpg" alt="My Favourite Sponsor" />
