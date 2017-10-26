@@ -1,4 +1,4 @@
-The practice used in the IOSPE project for encoding metadata in multiple languages is to put it in subsequent elements having the attribute _xml:lang_. Here's an example:
+The practice used in the IOSPE project for encoding metadata in multiple languages is to create duplicate elements distinguished by the value of the _xml:lang_ attribute. Here is an example:
 
 ```xml
      <msContents>
@@ -17,11 +17,34 @@ We begin by defining a parameter to the transformation:
 ```xml
     <xsl:param name="language"/>
 ```
-We then need to write a template that matches on any element that has the _xml:lang_ attribute different from the supplied language parameter: 
+We then need to write a template that matches on any element that has the _xml:lang_ attribute different from the supplied language parameter. This template is empty so it effectively leaves them out: 
 ```xml
     <xsl:template match="*[@xml:lang!=$language]"/>
 ```
-Another template will make a copy of all attributes and nodes and apply 
+This would also leave out the `<div edition="type">`, so we need to write another template that will make a copy of it. Let us also give it a priority="10":
+```xml
+    <xsl:template priority="10" match="tei:div[@type='edition']">
+      <xsl:copy>
+        <xsl:apply-templates select="@*|node()"/>
+      </xsl:copy>
+    </xsl:template>
+```
+The next template will make a copy of all attributes and nodes (those that are left and therefore have the value of _xml:lang_ equal to the parameter language):
+```xml
+    <xsl:template match="@*|node()">
+      <xsl:copy>
+        <xsl:apply-templates select="@*|node()"/>
+      </xsl:copy>
+   </xsl:template>
+```
+Lastly we can write another template about any content in `<foreign>` elements so we get them displayed:
+```xml
+    <xsl:template match="tei:foreign" priority="10">
+      <xsl:copy>
+        <xsl:apply-templates select="@*|node()"/>
+      </xsl:copy>
+    </xsl:template>
+```
 
 We can now include the map:transform using this xsl in the map:match in internal.xmap. Inside the `<map:transform>` element we need to pass the language parameter with value="{1}" as this is the first variable supplied in through the url. This is how the entire map:match should look like when we're done:
 
