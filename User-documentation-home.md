@@ -13,7 +13,7 @@ EFES is designed to be easy to deploy by an epigraphist, papyrologist or histori
  * [Creating an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository)
  * [Creating a new edition structure template](https://github.com/EpiDoc/EFES/wiki/Creating-a-new-edition-structure-template)
  * [Creating a parallel display for interpretive and diplomatic editions](https://github.com/EpiDoc/EFES/wiki/Interpretive-and-diplomatic-editions:-parallel-display)
- * Managing vocabularies and authority lists (to be added).
+ * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
 
 ## Adding your EpiDoc XML files to EFES
 
