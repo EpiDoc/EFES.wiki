@@ -1,8 +1,9 @@
 1. Check you have Java 7 or 8 on your machine, and if not, download and install it from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github if you have an account already.
 1. If you downloaded the ZIP file, unpack it in a directory of your choosing.
-1. 1. Windows: run the build.bat batch file in the command prompt; you can also run it by double clicking.
-1. 1. GNU/Linux or Mac OS X: navigate to your EFES folder in the terminal and run the build.sh file (`sh build.sh`).
+1. 
+  1. Windows: run the build.bat batch file in the command prompt; you can also run it by double clicking.
+  1. GNU/Linux or Mac OS X: navigate to your EFES folder in the terminal and run the build.sh file (`sh build.sh`).
 This script will start Jetty, a lightweight web server that is pre-configured to run all of the EFES components.
 1. In your file navigator navigate to /webapps/ROOT/content/xml/ and create a folder named “epidoc”. This is where you will put your EpiDoc XML files.
 1. Visit http://127.0.0.1:9999/ with your web browser. You’ll see a “Welcome to EFES” page.
