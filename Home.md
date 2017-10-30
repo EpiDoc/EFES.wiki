@@ -11,7 +11,7 @@ This platform will be based on existing tools (e.g. [Kiln](https://github.com/kc
 
 #### Project Team
 
- * Gabriel Bodard (PI), Reader in Digital Classics, Institute of Classical Studies, University of London
+ * Gabriel Bodard, Reader in Digital Classics, Institute of Classical Studies, University of London, Principal Investigator
  * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform
  * Polina Yordanova, Sofia, Bulgaria, who will coordinate the design, specification, and user documentation
 
