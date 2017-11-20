@@ -1,6 +1,6 @@
-**EpiDoc Front-End Services** (EFES) will be a free, easy to use, highly customisable platform for the online publication of ancient texts in [EpiDoc XML](http://epidoc.sf.net/), allowing the creation of multiple indices, search and browse interface, geographical visualisation, and integration with linked open data.
+**EpiDoc Front-End Services** (EFES) is a free, easy to use, highly customisable platform for the online publication of ancient texts in [EpiDoc XML](http://epidoc.sf.net/), allowing the creation of multiple indices, search and browse interface, geographical visualisation, and integration with linked open data.
 
-This platform will be based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh/kiln); [EpiDoc XSLT](https://github.com/EpiDoc/Stylesheets); [IOSPE](http://iospe.kcl.ac.uk/); [Papyri.info](http://papyri.info/)) and input from scholars involved in some of the leading digital epigraphy projects from Europe and USA. One of the project's key aims is that the specialized features can be selected from and deployed by a non-specialist user, to which end we are writing detailed documentation and offering training in the use of the tool. The flexibility that comes with this customisation will also help reduce the artificial barriers between the study of ancient cultures of the Mediterranean and the rest of the world, and this expansion into new areas will in turn lead to further developments in the EpiDoc standard itself.
+This platform is based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh/kiln); [EpiDoc XSLT](https://github.com/EpiDoc/Stylesheets); [IOSPE](http://iospe.kcl.ac.uk/); [Papyri.info](http://papyri.info/)) and input from scholars involved in some of the leading digital epigraphy projects from Europe and USA. One of the project's key aims is that the specialized features can be selected from and deployed by a non-specialist user, to which end we are writing detailed documentation and offering training in the use of the tool. The flexibility that comes with this customisation also helps reduce the artificial barriers between the study of ancient cultures of the Mediterranean and the rest of the world, and this expansion into new areas is expected in turn to lead to further developments in the EpiDoc standard itself.
 
 #### Documentation
 
@@ -17,7 +17,7 @@ This platform will be based on existing tools (e.g. [Kiln](https://github.com/kc
 
 #### Training events
 
- * London, UK, September 25-29, 2017 (fully booked)
+ * London, UK, September 25-29, 2017
  * Sofia, Bulgaria, Oct 30-Nov 3, 2017 
 
 #### News
