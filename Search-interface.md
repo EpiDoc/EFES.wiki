@@ -1,3 +1,5 @@
+## Facets
+
 Facets allow us to do complex searches on our data using filters that group the inscriptions by a certain feature (such as the origin, support material etc.). By applying multiple filters we can narrow down the results we get from our search and thus quickly find what we're looking for.
 
 EFES comes with the following facets already created:
@@ -70,3 +72,7 @@ Here is a short description of each attribute's purpose and possible values:
 1. **facet_query.xml** — We've taken care of the indexing part of the process and Solr has received and stored the data that will feed the facet. We now need to fix the querying part and ask Solr to give us this data back in a respective facet field. The list of facet fields that display the results given from Solr is in facet_query.xml that lives in **webapps/ROOT/assets/queries/solr**. Create a new `<facet.field>` element containing the name of the facet - `<facet.field>inscription_category</facet.field>`.
 1. **If you are using authority files, you also need to add a new lookup field in config.xmap** that lives in **webapps/ROOT/sitemaps/**. The list of fields is in the `<rdf-facet-lookup-fields>` element, c. line 70. Add the name of the field separated from the rest with a comma and no white-space.
 1. If that markup hasn’t been already harvested before, we need to change authority-to-rdf.xsl to harvest the rdf from the authority lists. Currently EFES supports the TEI markup used in IOSPE's authority lists (tei:place and children, tei:person and children, tei:org and children, tei:item with tei:term and tei:gloss, etc.)
+
+## Date slider
+
+The date slider can be customised by modifying the HTML markup in `webapps/ROOT/assets/templates/search.xml`, particularly the attribute values on the div#date-slider-widget. `data-range-min` and `data-range-max` specify the bounds of the slider, while `data-value-min` and `data-value-max` specify the initial values of the slider. `data-step` specifies the increments of each slider handle, while `data-label-prefix` and `data-label-suffix` provide the text that goes before and after the label's indication of the current values.
