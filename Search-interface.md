@@ -1,4 +1,4 @@
-## Facets
+# Facets
 
 Facets allow us to do complex searches on our data using filters that group the inscriptions by a certain feature (such as the origin, support material etc.). By applying multiple filters we can narrow down the results we get from our search and thus quickly find what we're looking for.
 
@@ -13,11 +13,11 @@ EFES comes with the following facets already created:
 * Support material
 * Support object - type
 
-# Removing facets
+## Removing facets
 
 If you would like to remove any of the existing facets, you could simply comment out or delete the ```<facet.field>``` element containing the facet from **facet_query.xml** in **webapps/ROOT/assets/queries/solr/**. This file defines the search query sent to Solr. Therefore by removing a ```<facet.field>``` from this file Solr will no longer facet on that field.
 
-# Creating facets
+## Creating facets
 
 These are the steps you need to follow when creating a new facet:
 1. Inspect the encoding of your inscription for the precise markup representing the data you want to include in your facets;
@@ -73,6 +73,6 @@ Here is a short description of each attribute's purpose and possible values:
 1. **If you are using authority files, you also need to add a new lookup field in config.xmap** that lives in **webapps/ROOT/sitemaps/**. The list of fields is in the `<rdf-facet-lookup-fields>` element, c. line 70. Add the name of the field separated from the rest with a comma and no white-space.
 1. If that markup hasn’t been already harvested before, we need to change authority-to-rdf.xsl to harvest the rdf from the authority lists. Currently EFES supports the TEI markup used in IOSPE's authority lists (tei:place and children, tei:person and children, tei:org and children, tei:item with tei:term and tei:gloss, etc.)
 
-## Date slider
+# Date slider
 
 The date slider can be customised by modifying the HTML markup in `webapps/ROOT/assets/templates/search.xml`, particularly the attribute values on the div#date-slider-widget. `data-range-min` and `data-range-max` specify the bounds of the slider, while `data-value-min` and `data-value-max` specify the initial values of the slider. `data-step` specifies the increments of each slider handle, while `data-label-prefix` and `data-label-suffix` provide the text that goes before and after the label's indication of the current values.
