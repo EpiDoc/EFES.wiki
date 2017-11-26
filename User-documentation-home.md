@@ -1,6 +1,22 @@
-This site will be the home of user documentation of the EFES platform.
+This site is the home of user documentation of the EFES platform.
 
-EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. We will add documentation and tutorials to this site, including:
+## Before you start...
+
+EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. For finer customization some basic understanding of XSLT and XPath might be useful, although in reality the infrastructure of the platform has been laid in such a way that by copying and pasting preexisting code one can find their way around by only committing minor changes where relevant.
+
+## Presumptions
+
+There are a few presumptions on the basis of which EFES has been built:
+- your inscriptions should be in valid XML files encoded according to the EpiDoc standards
+- you should have one file per inscription
+- your authority files should follow the structure of the ones provided
+- your images can be in any image format, but currently only jpeg files are processed into thumbnails
+- your multilingual metadata is contained in repeated elements with _@xml:lang_.
+
+In case your project treats any of the aforementioned aspects differently, the sitemaps need to modified to reflect your methods.
+
+## Tutorial pages
+The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snip-its of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * [File layout and structure](https://github.com/EpiDoc/EFES/wiki/EFES-Structure-and-File-Layout)
@@ -16,6 +32,8 @@ EFES is designed to be easy to deploy by an epigraphist, papyrologist or histori
  * [Creating a new edition structure template](https://github.com/EpiDoc/EFES/wiki/Creating-a-new-edition-structure-template)
  * [Creating a parallel display for interpretive and diplomatic editions](https://github.com/EpiDoc/EFES/wiki/Interpretive-and-diplomatic-editions:-parallel-display)
  * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
+
+Since EFES is as a derivative of Kiln, features that are more generic and not only EFES-specific are covered in the [Kiln documentation](http://kiln.readthedocs.io/en/latest/).
 
 ## Adding your EpiDoc XML files to EFES
 
