@@ -7,7 +7,7 @@ EFES is designed to be easy to deploy by an epigraphist, papyrologist or histori
  * [Components of EFES](https://github.com/EpiDoc/EFES/wiki/Components-of-EFES)
  * [Configuring EpiDoc XML display](https://github.com/EpiDoc/EFES/wiki/Configuring-EpiDoc-XML-display)
  * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices)
- * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Facets)
+ * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Search-interface)
  * Managing multilingual sites
     * [Adding translations](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites----adding-translations)
     * [Displaying multilingual metadata](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites:-display-of-multilingual-metadata)
