@@ -24,4 +24,4 @@ This allows us to provide a translation for every text which is within an ```<i1
 </catalogue>
 ```
 
-When you first download the EFES package, of the provided templates and menus, only assets/templates/home.xml and assets/menu/main.xml have partial i18n markup; this must be added where appropriate. 
+When you first download the EFES package, of the provided templates and menus, only assets/templates/home.xml and assets/menu/main.xml have partial i18n markup; this must be added where appropriate. Sometimes this will need to be within XSLT documents. An example is provided in ``stylesheets/solr/results-to-html.xsl``, which wraps facet names in i18n markup with keys of the form ``facet-{name of facet field}`` (eg, ``facet-origin_place``).
