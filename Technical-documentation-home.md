@@ -4,3 +4,4 @@
 * [Mapping](https://github.com/EpiDoc/EFES/wiki/Mapping-spec)
 * [Images](https://github.com/EpiDoc/EFES/wiki/Images-spec)
 * [EpiDoc XSLT](https://github.com/EpiDoc/EFES/wiki/EpiDoc-XSLT)
+* [Search system](https://github.com/EpiDoc/EFES/wiki/Search-system)
