@@ -15,12 +15,21 @@ There are a few presumptions on the basis of which EFES has been built:
 
 In case your project treats any of the aforementioned aspects differently, the sitemaps need to modified to reflect your methods.
 
+## Quickstart
+1. Download or clone the EFES code from the GitHub repository.
+1. Open a terminal window/command line and go to the directory where EFES is installed.
+1. Run the command build.sh (Mac OS X/Linux) or build.bat (Windows), and leave the Terminal window open.
+1. Open a browser and got to http://127.0.0.1:9999/. It should display a welcome page together with some very basic navigation.
+1. Store project XML content (EpiDoc files) in the folder **/webapps/ROOT/content/xml/epidoc/**.
+1. View HTML versions of your XML files at http://127.0.0.1:9999/en/inscriptions/.
+
 ## Tutorial pages
 The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snip-its of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * [File layout and structure](https://github.com/EpiDoc/EFES/wiki/EFES-Structure-and-File-Layout)
  * [Components of EFES](https://github.com/EpiDoc/EFES/wiki/Components-of-EFES)
+ * [Adding EpiDoc XML files to EFES](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES)
  * [Configuring EpiDoc XML display](https://github.com/EpiDoc/EFES/wiki/Configuring-EpiDoc-XML-display)
  * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices)
  * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Search-interface)
@@ -35,9 +44,3 @@ The following tutorial pages are directed both towards people who have attended 
 
 Since EFES is as a derivative of Kiln, features that are more generic and not only EFES-specific are covered in the [Kiln documentation](http://kiln.readthedocs.io/en/latest/).
 
-## Adding your EpiDoc XML files to EFES
-
- * From the command line, run the build.bat file (if you are using a Windows operated machine) or the build.sh script (if you are running Mac OS X or GNU/Linux). This will start Jetty - a webserver that can support all the components of EFES in the beginning of your project (for more detailed instructions see [Installation](https://github.com/EpiDoc/EFES/wiki/Installation) )
- * In your file explorer navigate to **webapps/ROOT/content/xml/epidoc/** (create that directory if necessary) and place your XML files (with .xml extension) there. 
- * In the browser index the files with the **Index all (search)** button from the [Admin page](http://127.0.0.1:9999/admin/) (note that if the server is not already running you will not be able to connect)
- * You should now be able to see a list of your XML files when you open the [Inscriptions](http://127.0.0.1:9999/en/inscriptions/) page.
