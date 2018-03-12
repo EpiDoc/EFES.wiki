@@ -19,6 +19,7 @@ This platform is based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh
 
  * London, UK, September 25-29, 2017
  * Sofia, Bulgaria, Oct 30-Nov 3, 2017 
+ * London, UK, April 9–13, 2018
 
 #### News
 
