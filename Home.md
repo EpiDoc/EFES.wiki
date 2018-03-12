@@ -4,7 +4,7 @@ This platform is based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh
 
 #### Documentation
 
- * [User documentation home](https://github.com/EpiDoc/EFES/wiki/User-documentation-home)
+ * [User documentation home](https://github.com/EpiDoc/EFES/wiki/User-documentation-home) - quickstart and detailed tutorial 
  * [Technical documentation home](https://github.com/EpiDoc/EFES/wiki/Technical-documentation-home)
  * Ongoing development and workplan ([Issues](https://github.com/EpiDoc/EFES/issues))
  * [Project report and documentation home](https://github.com/EpiDoc/EFES/wiki/Project-documentation-home)
