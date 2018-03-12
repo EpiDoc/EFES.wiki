@@ -24,3 +24,5 @@ This platform is based on existing tools (e.g. [Kiln](https://github.com/kcl-ddh
 #### News
 
  * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
+ * Presented EFES at [Visible Words conference and workshop](https://www.brown.edu/academics/classics/visible-words-workshop), Brown University, October 5–7, 2017
+ * Presenting EFES at [Epigraphies of Anatolia](http://adkam.akdeniz.edu.tr/epigraphies-of-anatolia) conference, Antalya, April 24–27, 2018
