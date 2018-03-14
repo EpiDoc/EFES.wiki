@@ -14,6 +14,17 @@
  * [EpiDoc Reference Stylesheets](https://github.com/EpiDoc/Stylesheets)
  * [Ancient Inscriptions of the Northern Black Sea](http://iospe.kcl.ac.uk/), King's College London
 
+#### Collaborators and testers
+
+ * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project)
+ * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
+ * Paul Caton (King's College London)
+ * Tamara Kalkhitashvili (Ilia State University, Tbilisi, Georgia)
+ * Irene Vagionakis (University of Venice)
+ * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
+ * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
+ * Jan-Matieu Carbon (Sorbonne/Dodona Online)
+
 #### EFES training events
 
  * London, UK, September 25-29, 2017 ([programme](https://goo.gl/AA75Vj))
