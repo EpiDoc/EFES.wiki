@@ -5,9 +5,7 @@
     1. Windows: 
         1. in the search box in the Start menu type: cmd
         2. navigate to your EFES folder like so: cd "Desktop\EFES-master\EFES"
-        3. type the command: build.bat
-
-<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Windows_build.PNG)<br>
+        3. type the command: build.bat<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Windows_build.PNG)<br>
     
     1. GNU/Linux or Mac OS X: 
         1. in the search box type: terminal
