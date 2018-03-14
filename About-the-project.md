@@ -19,7 +19,7 @@
  * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project)
  * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
  * Paul Caton (King's College London)
- * Tamara Kalkhitashvili (Ilia State University, Tbilisi, Georgia)
+ * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
  * Irene Vagionakis (University of Venice)
  * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
  * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
