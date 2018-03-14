@@ -26,7 +26,7 @@ In case your project treats any of the aforementioned aspects differently, the s
 The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snip-its of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
- * [EpiDoc XML files to EFES](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES)
+ * [Running EFES with your EpiDoc XML](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES)
  * [Configuring EpiDoc XML display](https://github.com/EpiDoc/EFES/wiki/Configuring-EpiDoc-XML-display)
  * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices)
  * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Search-interface)
