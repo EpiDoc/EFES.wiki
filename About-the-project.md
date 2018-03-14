@@ -1,4 +1,4 @@
-#### Core Project Team
+#### Core project team
 
  * Gabriel Bodard, Reader in Digital Classics, Institute of Classical Studies, University of London: Principal Investigator
  * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform: developer (2017)
@@ -8,7 +8,13 @@
 
  * [Andrew W. Mellon Foundation](https://mellon.org/)
 
-#### Training events
+#### Contributing software
+
+ * [Kiln](http://kiln.readthedocs.io/en/latest/), King's Digital Lab, King's College London
+ * [EpiDoc Reference Stylesheets](https://github.com/EpiDoc/Stylesheets)
+ * [Ancient Inscriptions of the Northern Black Sea](http://iospe.kcl.ac.uk/), King's College London
+
+#### EFES training events
 
  * London, UK, September 25-29, 2017 ([programme](https://goo.gl/AA75Vj))
  * Sofia, Bulgaria, Oct 30-Nov 3, 2017 ([programme](https://goo.gl/QBrLeP))
