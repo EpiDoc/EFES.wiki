@@ -1,7 +1,8 @@
 1. Check you have Java 7 or 8 on your machine, and if not, download and install it from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github if you have an account already.
 1. If you downloaded the ZIP file, unpack it in a directory of your choosing.
-1. Open up your Command prompt/Terminal like so:
+1. Open up your Command prompt/Terminal.
+1. Start the EFES build process:
     1. Windows: 
         1. in the search box in the Start menu type: cmd
         2. navigate to your EFES folder like so: cd "Desktop\EFES-master\EFES"
