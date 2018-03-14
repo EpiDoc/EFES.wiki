@@ -1,8 +1,12 @@
 #### Core Project Team
 
- * Gabriel Bodard, Reader in Digital Classics, Institute of Classical Studies, University of London, Principal Investigator
- * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform, developer (2017)
- * Polina Yordanova, Sofia, Bulgaria, who will coordinate the design, specification, and user documentation (2017–2018)
+ * Gabriel Bodard, Reader in Digital Classics, Institute of Classical Studies, University of London: Principal Investigator
+ * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform: developer (2017)
+ * Polina Yordanova, Sofia, Bulgaria: design, specification, and user documentation (2017–2018)
+
+#### Funder
+
+ * [Andrew W. Mellon Foundation](https://mellon.org/)
 
 #### Training events
 
