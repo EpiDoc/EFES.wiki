@@ -43,5 +43,5 @@ The following tutorial pages are directed both towards people who have attended 
  * [Creating a parallel display for interpretive and diplomatic editions](https://github.com/EpiDoc/EFES/wiki/Interpretive-and-diplomatic-editions:-parallel-display)
  * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
 
-Since EFES is an a derivative of Kiln, features that are more generic and not only EFES-specific are covered in the [Kiln documentation](http://kiln.readthedocs.io/en/latest/).
+Since EFES is a derivative of Kiln, features that are more generic and not only EFES-specific are covered in the [Kiln documentation](http://kiln.readthedocs.io/en/latest/).
 
