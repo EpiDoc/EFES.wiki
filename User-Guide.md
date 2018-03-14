@@ -9,7 +9,7 @@ There are a few assumptions on the basis of which EFES has been built. If you wo
 - you have one file per inscription;
 - your authority files follow the structure of the ones provided;
 - your images can be in any image format, but currently only jpeg files are processed into thumbnails;
-- your multilingual metadata is contained in repeated elements with _@xml:lang_.
+- if you are running a multilingual project, your multilingual metadata is contained in repeated elements with _@xml:lang_.
 
 In case your project treats any of the aforementioned aspects differently, the sitemaps need to be modified to reflect your methods.
 
