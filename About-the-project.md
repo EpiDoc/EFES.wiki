@@ -1,8 +1,8 @@
 #### Core project team
 
  * Gabriel Bodard, Reader in Digital Classics, Institute of Classical Studies, University of London: Principal Investigator
- * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform: developer (2017)
- * Polina Yordanova, Sofia, Bulgaria: design, specification, and user documentation (2017–2018)
+ * Jamie Norrish, Wellington, New Zealand, one of the authors of the Kiln platform: developer (2017)
+ * Polina Yordanova, Sofia, Bulgaria/Institute of Classical Studies: design, specification, and user documentation (2017–2018)
 
 #### Funder
 
@@ -16,14 +16,14 @@
 
 #### Collaborators and testers
 
- * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project)
- * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
- * Paul Caton (King's College London)
- * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
- * Irene Vagionakis (University of Venice)
- * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
- * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
  * Jan-Matieu Carbon (Sorbonne/Dodona Online)
+ * Paul Caton (King's College London), help with Kiln
+ * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
+ * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
+ * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
+ * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project), developer
+ * Irene Vagionakis (University of Venice)
+ * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
 
 #### EFES training events
 
