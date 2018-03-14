@@ -4,8 +4,6 @@
  * Jamie Norrish, Wellington, New Zealand, one of the lead developers of the Kiln platform
  * Polina Yordanova, Sofia, Bulgaria, who will coordinate the design, specification, and user documentation
 
-#### About the project (team, support, training events, news)
-
 #### Training events
 
  * London, UK, September 25-29, 2017
