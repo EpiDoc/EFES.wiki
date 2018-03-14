@@ -3,6 +3,7 @@
  * Gabriel Bodard (Reader in Digital Classics, Institute of Classical Studies, University of London): Principal Investigator
  * Jamie Norrish (Wellington, New Zealand, author of the Kiln platform): developer, 2017
  * Polina Yordanova (Sofia, Bulgaria/Institute of Classical Studies): design, specification, and user documentation, 2017–2018
+ * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica): training and documentation, 2017–2018
 
 #### Funder
 
@@ -33,6 +34,5 @@
  * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
  * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
  * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
- * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project), developer
  * Irene Vagionakis (University of Venice)
  * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
