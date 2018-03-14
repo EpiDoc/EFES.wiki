@@ -4,9 +4,9 @@
 
 ***
 
- * If you want to download EFES and use it for your project, we recommend you read the [User Guide](https://github.com/EpiDoc/EFES/wiki/User-Guide) (quickstart and detailed tutorial).
+ * If you want to download EFES and use it for your project, we recommend you read the [**User Guide**](https://github.com/EpiDoc/EFES/wiki/User-Guide) (quickstart and detailed tutorial).
 
- * If you're developping on EFES, supporting or hosting an EFES project, take a look at the [Technical Documentation](https://github.com/EpiDoc/EFES/wiki/Technical-documentation-home).
+ * If you're developping on EFES, supporting or hosting an EFES project, take a look at the [**Technical Documentation**](https://github.com/EpiDoc/EFES/wiki/Technical-documentation-home).
 
 ***
 
