@@ -26,9 +26,7 @@ In case your project treats any of the aforementioned aspects differently, the s
 The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snip-its of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
- * [File layout and structure](https://github.com/EpiDoc/EFES/wiki/EFES-Structure-and-File-Layout)
- * [Components of EFES](https://github.com/EpiDoc/EFES/wiki/Components-of-EFES)
- * [Adding EpiDoc XML files to EFES](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES)
+ * [EpiDoc XML files to EFES](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES)
  * [Configuring EpiDoc XML display](https://github.com/EpiDoc/EFES/wiki/Configuring-EpiDoc-XML-display)
  * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices)
  * [Using the search interface and facets](https://github.com/EpiDoc/EFES/wiki/Search-interface)
@@ -39,7 +37,9 @@ The following tutorial pages are directed both towards people who have attended 
  * [Creating an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository)
  * [Creating a new edition structure template](https://github.com/EpiDoc/EFES/wiki/Creating-a-new-edition-structure-template)
  * [Creating a parallel display for interpretive and diplomatic editions](https://github.com/EpiDoc/EFES/wiki/Interpretive-and-diplomatic-editions:-parallel-display)
- * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
+ * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists)
+ * [Structure and description of EFES directories and files](https://github.com/EpiDoc/EFES/wiki/EFES-Structure-and-File-Layout)
+ * [Components of EFES](https://github.com/EpiDoc/EFES/wiki/Components-of-EFES).
 
 Since EFES is a derivative of Kiln, features that are more generic and not only EFES-specific are covered in the [Kiln documentation](http://kiln.readthedocs.io/en/latest/).
 
