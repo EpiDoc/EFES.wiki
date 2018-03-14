@@ -13,6 +13,8 @@
    ` myname@-Macbook ~> cd Desktop/EFES/` <br>
     ` myname@-Macbook ~/D/EFES> sh build.sh ` <br>
 
+![Mac_build](https://drive.google.com/open?id=1yWFvWQobt9bma-JnP3F_gMRPJF5U-uQX)
+
 This script will start Jetty, a lightweight web server that is pre-configured to run all of the EFES components.
 1. In your file navigator navigate to /webapps/ROOT/content/xml/epidoc/ (create the "epidoc" folder if missing). This is where you will put your EpiDoc XML files.
 1. Visit http://127.0.0.1:9999/ with your web browser. You’ll see a “Welcome to EFES” page.
