@@ -14,17 +14,6 @@
  * [EpiDoc Reference Stylesheets](https://github.com/EpiDoc/Stylesheets)
  * [Ancient Inscriptions of the Northern Black Sea](http://iospe.kcl.ac.uk/), King's College London
 
-#### Collaborators and testers
-
- * Jan-Matieu Carbon (Sorbonne/Dodona Online)
- * Paul Caton (King's College London), help with Kiln
- * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
- * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
- * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
- * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project), developer
- * Irene Vagionakis (University of Venice)
- * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
-
 #### EFES training events
 
  * London, UK, September 25-29, 2017 ([programme](https://goo.gl/AA75Vj))
@@ -36,3 +25,14 @@
  * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
  * Presented EFES at [Visible Words conference and workshop](https://www.brown.edu/academics/classics/visible-words-workshop), Brown University, October 5–7, 2017
  * Presenting EFES at [Epigraphies of Anatolia](http://adkam.akdeniz.edu.tr/epigraphies-of-anatolia) conference, Antalya, April 24–27, 2018
+
+#### Collaborators and testers
+
+ * Jan-Matieu Carbon (Sorbonne/Dodona Online)
+ * Paul Caton (King's College London), help with Kiln
+ * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
+ * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
+ * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
+ * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica project), developer
+ * Irene Vagionakis (University of Venice)
+ * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
