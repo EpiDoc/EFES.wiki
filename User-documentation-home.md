@@ -4,16 +4,16 @@ This site is the home of user documentation of the EFES platform.
 
 EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. For finer customization some basic understanding of XSLT and XPath might be useful, although in reality the infrastructure of the platform has been laid in such a way that by copying and pasting preexisting code one can find their way around by only committing minor changes where relevant.
 
-## Presumptions
+## Prerequisites
 
-There are a few presumptions on the basis of which EFES has been built:
-- your inscriptions should be in valid XML files encoded according to the EpiDoc standards
-- you should have one file per inscription
-- your authority files should follow the structure of the ones provided
-- your images can be in any image format, but currently only jpeg files are processed into thumbnails
+There are a few assumptions on the basis of which EFES has been built. If you would like to use EFES "out of the box", you should take care that:
+- your inscriptions are in valid XML files encoded according to the EpiDoc standards;
+- you have one file per inscription;
+- your authority files follow the structure of the ones provided;
+- your images can be in any image format, but currently only jpeg files are processed into thumbnails;
 - your multilingual metadata is contained in repeated elements with _@xml:lang_.
 
-In case your project treats any of the aforementioned aspects differently, the sitemaps need to modified to reflect your methods.
+In case your project treats any of the aforementioned aspects differently, the sitemaps need to be modified to reflect your methods.
 
 ## Quickstart
 1. Download or clone the EFES code from the GitHub repository.
