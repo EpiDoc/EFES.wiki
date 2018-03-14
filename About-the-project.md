@@ -20,7 +20,7 @@
  * Sofia, Bulgaria, Oct 30-Nov 3, 2017 ([programme](https://goo.gl/QBrLeP))
  * London, UK, April 9–13, 2018 ([programme](https://goo.gl/GpH6jL))
 
-#### News
+#### Presentations and publications
 
  * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
  * Presented EFES at [Visible Words conference and workshop](https://www.brown.edu/academics/classics/visible-words-workshop), Brown University, October 5–7, 2017
