@@ -16,11 +16,12 @@ There are a few assumptions on the basis of which EFES has been built. If you wo
 In case your project treats any of the aforementioned aspects differently, the sitemaps need to be modified to reflect your methods.
 
 ## Quickstart
-1. Download or clone the EFES code from the GitHub repository.
+1. [Download](https://github.com/EpiDoc/EFES/archive/master.zip) or clone the EFES code from the GitHub repository.
 1. Open a terminal window/command line and go to the directory where EFES is installed.
 1. Run the command build.sh (Mac OS X/Linux) or build.bat (Windows), and leave the Terminal window open.
-1. Open a browser and got to http://127.0.0.1:9999/. It should display a welcome page together with some very basic navigation.
+1. Open a browser and go to http://127.0.0.1:9999/. It should display a welcome page together with some very basic navigation.
 1. Store project XML content (EpiDoc files) in the folder **/webapps/ROOT/content/xml/epidoc/**.
+1. Index newly added files through the Admin panel on the site. 
 1. View HTML versions of your XML files at http://127.0.0.1:9999/en/inscriptions/.
 
 ## Tutorial pages
