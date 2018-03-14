@@ -2,11 +2,11 @@
 1. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github if you have an account already.
 1. If you downloaded the ZIP file, unpack it in a directory of your choosing.
 1. Open up your Command prompt/Terminal:
-    1. Windows: navigate to your EFES folder and run the build.bat batch file; you can also run it by double clicking.
+    1. Windows: 
+        1. in the search box in the Start menu type: cmd
+        2. navigate to your EFES folder like so: cd "Desktop\EFES-master\EFES"
+        3. type the command: build.bat
 
-
-    ` C:\Users\myname> cd "Desktop\EFES-master\EFES"` <br>
-    `  C:\Users\myname\Desktop\EFES-master\EFES> build.bat ` <br>
 <br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Windows_build.PNG)<br>
     
     1. GNU/Linux or Mac OS X: navigate to your EFES folder and run the build.sh file (sh build.sh).
