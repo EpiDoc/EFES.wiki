@@ -18,3 +18,5 @@
 1. Visit http://127.0.0.1:9999/ with your web browser. You’ll see a “Welcome to EFES” page.
 1. Congratulations! EFES is now all set up. You can start filling in your content.
 
+**Remember to keep Jetty running on your Terminal/Command Line while working on EFES.**
+
