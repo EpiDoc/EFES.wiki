@@ -1,6 +1,11 @@
+# Search
+
+Thanks to the functionality provided by Solr, EFES comes with an inbuilt search engine that can perform lemma searches (provided you have lemmatized your inscriptions before uploading them into EFES), grouped searches and boolean queries. 
+
+
 # Facets
 
-Facets allow us to do complex searches on our data using filters that group the inscriptions by a certain feature (such as the origin, support material etc.). By applying multiple filters we can narrow down the results we get from our search and thus quickly find what we're looking for.
+Facets allow us to do complex searches on our data using filters that group the inscriptions into categories by a certain feature (such as the origin, support material etc.). By applying multiple filters we can narrow down the results we get from our search and thus quickly find what we're looking for.
 
 EFES comes with the following facets already created:
 * Author
