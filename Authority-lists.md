@@ -13,6 +13,7 @@ The authority files live in webapps/ROOT/content/authority. There must be an aut
 If you want to use different markup you can do so by defining its transformation into RDF in webapps/ROOT/stylesheets/rdf/**authority-to-rdf.xsl**.
 
 # Harvesting information into RDF
+In the beginning of your customization of EFES, it is useful to [set up an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) where you can store the RDF extracted from your data. 
 This allows for the information to be queried easily when it has been made use of in various context - e.g. in facets and indices. The types of markup that has been discussed in the previous section are already supported with an xslt that is found in webapps/ROOT/stylesheets/rdf/authority-to-rdf.xsl. In this file you can add your own custom rdf harvesting templates if you want to use any other markup. This is harvested in the Admin page through the **"Harvest All"** button or individually for every authority file with the "harvest" link next to it.
 
 # Using authority terms in facets
