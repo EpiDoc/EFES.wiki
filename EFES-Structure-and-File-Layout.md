@@ -1,3 +1,6 @@
+The EFES platform comprises of many folders and files, the sheer number of which could be intimidating. A vast amount of these files are necessary for internal processes and should not need to be modified by the user. Below is the structure and file layout in EFES; note that the folders/files in bold are those that the non-technical user should focus their attention on when they customize EFES for their project.
+
+
 * build.bat — Ant startup script for Windows.
 * build.sh — Ant startup script for Mac OS X/Linux.
 * buildfiles — Ant core build files. This should not need to be modified.
