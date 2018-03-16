@@ -27,7 +27,7 @@ The following tutorial pages are directed both towards people who have attended 
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * [Using the Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel) - indexing and harvesting, introspection
- * [Running EFES with your EpiDoc XML](https://github.com/EpiDoc/EFES/wiki/Adding-EpiDoc-XML-files-to-EFES) - adding your files, configuring EpiDoc XML display, creating new edition structure templates
+ * [Running EFES with your EpiDoc XML](https://github.com/EpiDoc/EFES/wiki/Running-EFES-with-your-EpiDoc-XML-files) - adding your files, configuring EpiDoc XML display, creating new edition structure templates
  * [Managing vocabularies and authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists)
  * [Creating an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository)
  * [Using the epigraphic indices](https://github.com/EpiDoc/EFES/wiki/Indices) - removing/creating indices
