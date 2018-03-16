@@ -22,34 +22,46 @@ The [Apache Solr searching platform](http://lucene.apache.org/solr/) is the sear
 <br>Solr is a very powerful tool that can be used for things such as automatic stemming of words, tokenizing etc., which requires some more advanced technical knowledge (information can be found in [Apache's documentation](http://lucene.apache.org/solr/)). Its immediate out-of-the-box application in EFES is the possibility to perform lemma search (provided your inscriptions are lemmatized), grouped search, and boolean queries, for example. 
 
 ## Sesame
-Sesame is the triple store used for storing the RDF extracted from our data. Storing information in RDF allows us to export and share data between projects, create shared ontologies, vocabularies, authorities etc. In order to make use of Sesame's functionality, you need to [set up your own RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) at the start of your EFES project. This needs to be done once at the start of the project, after which the user is only expected to harvest through the Admin panel whenever a change occurs in the relevant markup or the authority files, or new files have been added.
+Sesame is the triple store used for storing the RDF extracted from our data. Storing information in RDF allows us to export and share data between projects, create shared ontologies, vocabularies, authorities etc. In order to make use of Sesame's functionality, you need to [set up your own RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) at the start of your EFES project. This needs to be done at the start of the project, after which the user is only expected to harvest through the Admin panel whenever a change occurs in the relevant markup or the authority files, or new files have been added.
 
 ## Cocoon
 [Apache Cocoon](http://cocoon.apache.org/2.1/) is the beating heart of EFES. It has been given a default setup for features, the need for which is shared between all epigraphic projects, such as pre-made indices, facets, transformations for the display of EpiDoc xml files.<br>
-<br> Cocoon operates on sitemaps - xml files that list the URLs for the site. They are comprised of mapmatches that define  what processes are needed for the generation of a web page. These instructions are in the form of three steps: generate, transform, serialize:
+<br> Cocoon operates on sitemaps - xml files that list the URLs for the site. They are comprised of mapmatches that define  what processes are needed for the generation of a web page. These instructions are in the form of three steps: generate (get the data from the source), transform (according to the specified transforming stylesheet), serialize (as xml, html or pdf):
 
+![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_InternalMapmatch.PNG)
 
-** screenshot EFES_InternalMapmatch*
+ When a url request is passed in the browser, it matches on the respective mapmatch that contains the instruction for assembling its building blocks. The source of each of those blocks is often depending on what is generated in the url so that’s why so many mapmatches have the stars for the variables (placed between {} ). For example, since EFES is built to be able to support multilingual sites, the language parameter is a variable that needs to be supplied in the url. All pages representing a transformed EpiDoc xml files have the same general outlook, the difference being which individual inscription is being displayed, hence they have a different variable for the respective filenumber.<br>
+<br> The sitemaps work in a chain of mounting. Cocoon looks into **sitemaps.xmap** for the rest of the sitemaps, so this file should never be modified by the user. 
 
- When a url request is passed in the browser, it matches on the respective mapmatch that contains the instruction for assembling its building blocks. The source of each of those blocks is often depending on what is generated in the url so that’s why so many mapmatches have the stars for the variables. For example, since EFES is built to be able to support multilingual sites, the language parameter is a variable that needs to be supplied in the url. All pages representing a transformed EpiDoc xml files have the same general outlook, the difference being which individual inscription is being displayed, hence they have a different variable for the respective filenumber.<br>
-<br> The sitemaps work in a chain of mounting. Cocoon looks into sitemaps.xmap for the rest of the sitemaps, so this file should never be modified by the user. The sitemaps that need to be modified in order for us to customize our project are:
+The following sitemaps can be modified in order for us to customize our project:
 
- * config.xmap — this is where we do most of the configuration for our project - we can specify the default language, add fields for RDF lookup when creating new [facets](https://github.com/EpiDoc/EFES/wiki/Search-interface) and [indices](https://github.com/EpiDoc/EFES/wiki/Indices) using authority lists, and change the variables which produce the edition structure for our EpiDoc files. The latter is done by changing the content of the epidoc-related variables c. line 80:
+ * config.xmap — this is where we do most of the configuration for our project - we can specify the default site language, add fields for RDF lookup when creating new [facets](https://github.com/EpiDoc/EFES/wiki/Search-interface) and [indices](https://github.com/EpiDoc/EFES/wiki/Indices) using authority lists, and change the variables which produce the edition structure for our EpiDoc files. The latter is done by changing the content of the epidoc-related variables c. line 80:
 
-** screenshot of variables**
-
+<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_EpiDocVariables.PNG)
  
- * internal.xmap — this sitemap contains internal (not exposed by URL) pipelines, such as those responsible for the preprocessing of documents prior to their use in another pipelines, normalizing and annotating them as required.
-
-** screenshot of preprocessing mapmatch**
+ * internal.xmap — this sitemap contains internal (not exposed by URL) pipelines, such as those responsible for the preprocessing of documents prior to their use in another pipelines, normalizing and annotating them as required. Such preprocessing is made of the EpiDoc xml files that contain multilingual metadata so that only the elements having the `@xml:lang` corresponding to the parameters given in the url get transformed.
 
  * main.xmap — contains the main pipelines that assemble and display the content of the site.
 
-** screenshot of home page**
 
-Note that sometimes sitemaps are not immediately recognized as xml files by the xml editors. It is possible that you will need to specify that you want this file to be treated an xml file, or simply drag the sitemap file into the open window of the editor.
+_Note that sometimes sitemaps are not immediately recognized as xml files by the xml editors. It is possible that you will need to specify that you want this file to be treated as an xml file, or simply drag the sitemap file into the open window of the editor._
 
 <br> Cocoon is what binds together all other components and allows us to communicate with Solr and Sesame.
+
+## Templates
+
+The templates are used for public urls to provide a general framework of the HTML and to have slots where we can put the content of our project. They can be found in **webapps/ROOT/assets/templates/**. <br>
+<br>The main benefit from using the templating system is the possibility to organize the structure of the website on different levels through inheriting. The features which are shared by all pages on the site can be defined in a template that is higher up the hierarchy, so if we want to commit some changes to these features, we only need to change the file containing them and the changes will be inherited from its descendants. In EFES  **base.xml** template defines the outermost structure that all other templates inherit from and specifies which CSS files should be used with the HTML.
+
+## Transformation stylesheets
+...
+
+## User content
+- Valid xml files, the transformation scenarios assume that the files have been encoded following the EpiDoc standards;
+- Authority files - link to page with detailed info
+- Images can be any format, but only JPEGS can be made into thumbnails
+
+
 
 
 
