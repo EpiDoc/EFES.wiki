@@ -46,19 +46,19 @@ The following sitemaps can be modified in order for us to customize our project:
 
 _Note that sometimes sitemaps are not immediately recognized as xml files by the xml editors. It is possible that you will need to specify that you want this file to be treated as an xml file, or simply drag the sitemap file into the open window of the editor._
 
-<br> Cocoon is what binds together all other components and allows us to communicate with Solr and Sesame.
+<br> Cocoon is what brings together all other components and allows us to communicate with Solr and Sesame. The interaction with Cocoon is made through the browser (by requesting url) or by directly manipulating the mapmatches that build it.
 
 ## Templates
 
-The templates are used for public urls to provide a general framework of the HTML and to have slots where we can put the content of our project. They can be found in **webapps/ROOT/assets/templates/**. <br>
-<br>The main benefit from using the templating system is the possibility to organize the structure of the website on different levels through inheriting. The features which are shared by all pages on the site can be defined in a template that is higher up the hierarchy, so if we want to commit some changes to these features, we only need to change the file containing them and the changes will be inherited from its descendants. In EFES  **base.xml** template defines the outermost structure that all other templates inherit from and specifies which CSS files should be used with the HTML.
+The templates are used for public urls to provide a general framework of the HTML and to have slots where we can put the content of our project. They are xml files that can be found in **webapps/ROOT/assets/templates/** and are transformed by cocoon into virtual XSLTs which in turn do the transformation of our data.<br>
+<br>The main benefit from using the templating system is the possibility to organize the structure of the website on different levels through inheriting. The features which are shared by all pages on the site can be defined in a template that is higher up the hierarchy, so if we want to commit some changes to these features, we only need to change the file containing them and the changes will be inherited from its descendants. For example in EFES  **base.xml** template defines the outermost structure that all other templates inherit from and specifies which CSS files should be used with the HTML.
 
-## Transformation stylesheets
-...
 
-## User content
-In order to make use of all functionality in EFES, your EpiDoc xml files must be well-formed and valid, since the transformation scenarios assume that the files have been encoded following the EpiDoc standards. Some facets and indices have been built with the assumption of [authority files]()
-- Images can be any format, but only JPEGS can be made into thumbnails
+
+## "Kiln" / "not kiln" division
+Being a specification of the Kiln platform, EFES has kept the separation between files that are part of its core (all files in ) and files that are project specific. Core kiln files are kept in **webapps/ROOT/kiln/** and should not be modified; they are "called" by files having the same names, but placed outside of the kiln folder. For example, there are 2 xsl files named tei-to-solr.xsl; one lives in **webapps/ROOT/_kiln_/stylesheets/solr**, and the other - in **webapps/ROOT/stylesheets/solr**. The one outside of kiln imports the Kiln-core stylesheet and provides us with a safe environment to modify it in, while making sure that key functionalities will not be disturbed:
+![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_KilnImport.PNG)
+
 
 
 
