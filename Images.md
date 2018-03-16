@@ -26,5 +26,5 @@ Content images (such as photos of the inscriptions) are stored in **webapps/ROOT
 
 Note that the file extension jpg should be explicitly provided, otherwise an error will occur. 
 
-The EpiDoc XSLT transforms the xml markup into html. It contains an image element referencing the thumbnail resource which is a link to the full image. The thumbnail image is automatically generated from a pipeline in main.xmap that only works with jpegs. If you want to use another image format you need to change the generate the thumbnails yourself.
+The EpiDoc XSLT transforms the xml markup into html. It contains an image element referencing the thumbnail resource which is a link to the full image. The thumbnail image is automatically generated from a pipeline in main.xmap that only works with jpegs. If you want to use another image format you need to change process that generates the thumbnails in main.xmap yourself.
 
