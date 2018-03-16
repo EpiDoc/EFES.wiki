@@ -57,8 +57,7 @@ The templates are used for public urls to provide a general framework of the HTM
 ...
 
 ## User content
-- Valid xml files, the transformation scenarios assume that the files have been encoded following the EpiDoc standards;
-- Authority files - link to page with detailed info
+In order to make use of all functionality in EFES, your EpiDoc xml files must be well-formed and valid, since the transformation scenarios assume that the files have been encoded following the EpiDoc standards. Some facets and indices have been built with the assumption of [authority files]()
 - Images can be any format, but only JPEGS can be made into thumbnails
 
 
