@@ -2,7 +2,7 @@
 
  * Gabriel Bodard (Reader in Digital Classics, Institute of Classical Studies, University of London): Principal Investigator
  * Jamie Norrish (Wellington, New Zealand, author of the Kiln platform): developer
- * Polina Yordanova (Sofia, Bulgaria/Institute of Classical Studies): design, specification, and user documentation
+ * Polina Yordanova (Sofia, Bulgaria/Institute of Classical Studies): design, specification, training, and user documentation
  * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica): training and documentation
 
 #### Funder
