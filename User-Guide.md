@@ -36,6 +36,7 @@ The following tutorial pages are directed both towards people who have attended 
  * Managing multilingual sites
     * [Adding translations](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites----adding-translations)
     * [Displaying multilingual metadata](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites:-display-of-multilingual-metadata)
+ * [Bibliographic concordance](https://github.com/EpiDoc/EFES/wiki/Bibliographic-concordance)
  * [Structure and description of EFES directories and files](https://github.com/EpiDoc/EFES/wiki/EFES-Structure-and-File-Layout)
  * [Components of EFES](https://github.com/EpiDoc/EFES/wiki/Components-of-EFES).
 
