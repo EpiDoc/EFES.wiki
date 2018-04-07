@@ -72,7 +72,7 @@ Let's make a new index of places mentioned in the texts. The first thing to do i
 * the value of the _@select_ on the `<xsl:value-of>` inside `<field name="index_item_name">`
 * the value of the _@match_ on the last xsl:template containing the call to field_index_instance_location.
 
-Let's copy the stylesheet epidoc-person_name-index-to-solr.xsl (as it too has only two columns in its display and there will be less things to modify in it) and rename it to **epidoc-mentioned_place-index-to-solr.xsl**. Here are the changes applied to fit the requirements of this index:
+Let's copy the stylesheet epidoc-person_name-index-to-solr.xsl (as it too has only two columns in its display and there will be fewer things to modify in it) and rename it to **epidoc-mentioned_place-index-to-solr.xsl**. Here are the changes applied to fit the requirements of this index:
    ```xml
   <xsl:template match="/">
     <add>
