@@ -21,6 +21,7 @@ EFES comes with the following facets already created:
 ## Removing facets
 
 If you would like to remove any of the existing facets, you could simply comment out or delete the ```<facet.field>``` element containing the facet from **facet_query.xml** in **webapps/ROOT/assets/queries/solr/**. This file defines the search query sent to Solr. Therefore by removing a ```<facet.field>``` from it Solr will no longer facet on that field.
+<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Facet-out.PNG)
 
 ## Creating facets
 
