@@ -18,7 +18,7 @@ The user's main interaction with Jetty consists of starting the EFES build proce
 
 ## Solr
 The [Apache Solr searching platform](http://lucene.apache.org/solr/) is the search engine in EFES. It stores and indexes our documents and responds to queries for the information it has stored. Solr has its own [interface](http://127.0.0.1:9999/solr/#/), which provides the possibility for a more technical configuration and shouldn't need to be configured by the user. The user's interaction with solr is made available through the sitemaps and the stylesheets associated with its indexing and querying functions, and through the Index functionality in the [Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel).<br>
-<br>Solr's instructions for indexing and storing are kept in the schema.xml file in **webapps/solr/conf/**. They get sent to Solr every time we start Jetty, so if we need to make any changes to them (for example, when we [create a new index](https://github.com/EpiDoc/EFES/wiki/Indices) that has more fields to store information into) we need to restart the server.<br>
+<br>Solr's instructions for indexing and storing are kept in the schema.xml file in **`webapps/solr/conf/`**. They get sent to Solr every time we start Jetty, so if we need to make any changes to them (for example, when we [create a new index](https://github.com/EpiDoc/EFES/wiki/Indices) that has more fields to store information into) we need to restart the server.<br>
 <br>Solr is a very powerful tool that can be used for things such as automatic stemming of words, tokenizing etc., which requires some more advanced technical knowledge (information can be found in [Apache's documentation](http://lucene.apache.org/solr/)). Its immediate out-of-the-box application in EFES is the possibility to perform lemma search (provided your inscriptions are lemmatized), grouped search, and boolean queries, for example. 
 
 ## Sesame
@@ -30,8 +30,8 @@ Sesame is the triple store used for storing the RDF extracted from our data. Sto
 
 ![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_InternalMapmatch.PNG)
 
- When a url request is passed in the browser, it matches on the respective mapmatch that contains the instruction for assembling its building blocks. The source of each of those blocks is often depending on what is generated in the url so that’s why so many mapmatches have the stars for the variables (placed between {} ). For example, since EFES is built to be able to support multilingual sites, the language parameter is a variable that needs to be supplied in the url. All pages representing a transformed EpiDoc xml files have the same general outlook, the difference being which individual inscription is being displayed, hence they have a different variable for the respective filenumber.<br>
-<br> The sitemaps work in a chain of mounting. Cocoon looks into **sitemaps.xmap** for the rest of the sitemaps, so this file should never be modified by the user. 
+ When a url request is passed in the browser, it matches on the respective mapmatch that contains the instruction for assembling its building blocks. The source of each of those blocks is often depending on what is generated in the url so that is why so many mapmatches have stars for the variables (placed between {} ). For example, since EFES is built to be able to support multilingual sites, the language parameter is a variable that needs to be supplied in the url. All pages representing a transformed EpiDoc xml files have the same general outlook, the difference being which individual inscription is being displayed, hence they have a different variable for the respective filenumber.<br>
+<br> The sitemaps work in a chain of mounting. Cocoon looks into **`sitemaps.xmap`** for the rest of the sitemaps, so this file should never be modified by the user. 
 
 The following sitemaps can be modified in order for us to customize our project:
 
@@ -50,14 +50,14 @@ _Note that sometimes sitemaps are not immediately recognized as xml files by the
 
 ## Templates
 
-The templates are used for public urls to provide a general framework of the HTML and to have slots where we can put the content of our project. They are xml files that can be found in **webapps/ROOT/assets/templates/** and are transformed by cocoon into virtual XSLTs which in turn do the transformation of our data.<br>
-<br>The main benefit from using the templating system is the possibility to organize the structure of the website on different levels through inheriting. The features which are shared by all pages on the site can be defined in a template that is higher up the hierarchy, so if we want to commit some changes to these features, we only need to change the file containing them and the changes will be inherited from its descendants. For example in EFES  **base.xml** template defines the outermost structure that all other templates inherit from and specifies which CSS files should be used with the HTML.
+The templates are used for public urls to provide a general framework of the HTML and to have slots where we can put the content of our project. They are xml files that can be found in **`webapps/ROOT/assets/templates/`** and are transformed by cocoon into virtual XSLTs which in turn do the transformation of our data.<br>
+<br>The main benefit from using the templating system is the possibility to organize the structure of the website on different levels through inheriting. The features which are shared by all pages on the site can be defined in a template that is higher up the hierarchy, so if we want to commit some changes to these features, we only need to change the file containing them and the changes will be inherited from its descendants. For example in EFES  **`base.xml`** template defines the outermost structure that all other templates inherit from and specifies which CSS files should be used with the HTML.
 
 
 
 ## "Kiln" / "not kiln" division
-Being a specification of the Kiln platform, EFES has kept the separation between files that are part of its core (all files in ) and files that are project specific. Core kiln files are kept in **webapps/ROOT/kiln/** and should not be modified; they are "called" by files having the same names, but placed outside of the kiln folder. For example, there are 2 xsl files named tei-to-solr.xsl; one lives in **webapps/ROOT/_kiln_/stylesheets/solr**, and the other - in **webapps/ROOT/stylesheets/solr**. The one outside of kiln imports the Kiln-core stylesheet and provides us with a safe environment to modify it in, while making sure that key functionalities will not be disturbed:
-![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_KilnImport.PNG)
+Being a specification of the Kiln platform, EFES has kept the separation between files that are part of its core and files that are project specific. Core kiln files are kept in **`webapps/ROOT/kiln/`** and should not be modified; they are "called" by files having the same names, but placed outside of the kiln folder. For example, there are 2 xsl files named `tei-to-solr.xsl`; one lives in **`webapps/ROOT/_kiln_/stylesheets/solr`**, and the other - in **`webapps/ROOT/stylesheets/solr`**. The one outside of kiln imports the Kiln-core stylesheet and provides us a safe environment to modify it in, while making sure that key functionalities will not be disturbed:
+<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_KilnImport.PNG)
 
 
 
