@@ -32,7 +32,9 @@ These indices are listed in the file **epidoc.xml** that lives in **webapps/ROOT
 
 # Removing indices
 
-If you would like to remove any of these pre-existing indices from your project, simply comment out the ```<div>``` containing the respective index and reindex through Admin.
+If you would like to remove any of these pre-existing indices from your project, simply comment out the ```<div>``` containing the respective index by putting `<!--` before and `-->` after it and reindex through Admin.
+
+<br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Comment-out.PNG)
 
 # Creating indices
 
