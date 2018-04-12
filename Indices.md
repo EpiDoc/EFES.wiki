@@ -69,7 +69,7 @@ Let's make a new index of places mentioned in the texts. The first thing to do i
    </div>
    ```
 
- We then have to create a stylesheet in **webapps/ROOT/stylesheets/solr/** that will give instructions to Solr for its indexing; this stylesheet must be named following the pattern **epidoc-*id of the index*-index-to-solr.xsl**. Since these stylesheets only import from other stylesheets associated with indexing, we can make a copy of an already existing one, change the name accordingly and change the XSLT to select the markup representing the data to be indexed. The parts that need might need changing are:
+ We then have to create a stylesheet in **webapps/ROOT/stylesheets/solr/** that will give instructions to Solr for its indexing; this stylesheet must be named following the pattern **epidoc-*id of the index*-index-to-solr.xsl**. Since these stylesheets only import from other stylesheets associated with indexing, we can make a copy of an already existing one, change the name accordingly and change the XSLT to select the markup representing the data to be indexed. The parts that might need changing are:
 * the value of the _@select_ and the _@group-by_ on the `<xsl:for-each-group>`
 * the value of the _@select_ on the `<xsl:value-of>` inside `<field name="index_item_name">`
 * the value of the _@match_ on the last xsl:template containing the call to field_index_instance_location.
