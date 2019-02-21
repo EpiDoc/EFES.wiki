@@ -25,14 +25,15 @@
 
  * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
  * Presented EFES at [Visible Words conference and workshop](https://www.brown.edu/academics/classics/visible-words-workshop), Brown University, October 5–7, 2017
- * Presenting EFES at [Epigraphies of Anatolia](http://adkam.akdeniz.edu.tr/epigraphies-of-anatolia) conference, Antalya, April 24–27, 2018
+ * Presented EFES at [Epigraphies of Anatolia](http://adkam.akdeniz.edu.tr/epigraphies-of-anatolia) conference, Antalya, April 24–27, 2018
 
 #### Collaborators and testers
 
+ * Elina Boeva (Sofia, Telamon Project)
  * Jan-Matieu Carbon (Sorbonne/Dodona Online)
  * Paul Caton (King's College London), help with Kiln
+ * Martina Filosa (Köln)
+ * Dimitar Iliev (Sofia, Telamon Project)
  * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
- * Franco Luciani (University of Newcastle/Servi Publici—Everyone's Slaves)
  * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
  * Irene Vagionakis (University of Venice)
- * Franziska Weise (University of Hamburg/Epigraphische Datenbank zum antike Kleinasien)
