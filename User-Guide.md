@@ -23,7 +23,7 @@ In case your project treats any of the aforementioned aspects differently, the s
 1. View HTML versions of your XML files at http://127.0.0.1:9999/en/inscriptions/.
 
 ## Tutorial pages
-The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snip-its of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
+The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snippets of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * [Using the Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel) - indexing and harvesting, introspection
