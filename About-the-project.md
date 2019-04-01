@@ -36,4 +36,5 @@
  * Dimitar Iliev (Sofia, Telamon Project)
  * Tamara Kalkhitashvili (Ilia State University, Tbilisi/Epigraphic Corpus of Georgia)
  * Charlotte Roueché (King's College London/Inscriptions of Roman Cyrenaica project)
+ * Alessio Sopracasa (Université Paris-Sorbonne)
  * Irene Vagionakis (University of Venice)
