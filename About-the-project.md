@@ -27,6 +27,7 @@
  * [Press release (ICS)](https://ics.sas.ac.uk/about-us/news/new-digital-publishing-tool-epidoc-front-end-services)
  * Presented EFES at [Visible Words conference and workshop](https://www.brown.edu/academics/classics/visible-words-workshop), Brown University, October 5–7, 2017
  * Presented EFES at [Epigraphies of Anatolia](http://adkam.akdeniz.edu.tr/epigraphies-of-anatolia) conference, Antalya, April 24–27, 2018
+ * Martina Filosa & Alessio Sopracasa (2020). "Encoding Byzantine Seals: SigiDoc." In _Proceedings of the 9th Conference of AIUCD (15-17 January, 2020)_. Available: https://aiucd2020.unicatt.it/aiucd-Sopracasa_Filosa.pdf 
 
 #### Collaborators and testers
 
