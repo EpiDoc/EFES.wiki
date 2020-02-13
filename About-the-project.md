@@ -20,7 +20,7 @@
  * London, UK, September 25-29, 2017 ([programme](https://goo.gl/AA75Vj))
  * Sofia, Bulgaria, Oct 30-Nov 3, 2017 ([programme](https://goo.gl/QBrLeP))
  * London, UK, April 9–13, 2018 ([programme](https://goo.gl/GpH6jL))
- * London, UK, April 20–24, 2020 (programme tba)
+ * London, UK, April 20–24, 2020 ([call for participants](https://ics.sas.ac.uk/events/event/22179))
 
 #### Presentations and publications
 
