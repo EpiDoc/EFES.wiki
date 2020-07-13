@@ -1,6 +1,7 @@
 __Sample host server setup (for Mac OS X / Unix)__
 
 __1. Get a host server__
+
 Usually the host server is provided by your institution. If you have not been provided with a host server, you can get one for example by using the Amazon Web Services (AWS). AWS allow you to create also a free instance, which could be useful for testing purposes. On AWS:
   * Create a free EC2 instance, for example with OS Amazon Linux AMI 2; choose a region; set a security group with inbound rule with type SSH, protocol TCP, port range 22, source Anywhere and a security group with inbound rule with type HTTP, protocol TCP, port range 80, source Anywhere; enable SSH connections on your computer, or disable the Firewall.
 
@@ -18,109 +19,174 @@ At this point you should have the following information:
 NB: If you are going to use a private key, before executing `scp` and `ssh` commands you will need to enter the computer folder in which you have saved the private key, by typing in the Terminal the command `cd path-to-folder-containing-key.pem`; also, you will need to replace each `ssh` with `ssh -i key.pem`, each `scp -r` with `scp -ri key.pem` and each `rsync -re ssh` with `rsync -re 'ssh -i key.pem'`.
 
 __2. Install Oracle Java Development Kit 8 (Oracle JDK 8) on the server and set `JAVA_HOME`__
+
 * Download Oracle Java JDK 8 (in our case we downloaded jdk-8u251-linux-x64.tar.gz) from [https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and save it in your Desktop (NB: you will require an Oracle JDK license for using it for online distribution of the EFES site)
 * Execute the following commands in the Terminal:
-`scp -r ~/Desktop/jdk-8u251-linux-x64.tar.gz user@IP:~`
-`ssh user@IP`
-`sudo mv jdk-8u251-linux-x64.tar.gz /opt/`
-`cd /opt`
-`sudo tar xzf jdk-8u251-linux-x64.tar.gz`
-`cd jdk1.8.0_251`
-`sudo update-alternatives --install /usr/bin/java java` `/opt/jdk1.8.0_251/bin/java 2`
-`sudo update-alternatives --config java`
-`sudo update-alternatives --install /usr/bin/jar jar` `/opt/jdk1.8.0_251/bin/jar 2`
-`sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar`
-`sudo update-alternatives --set javac /opt/jdk1.8.0_251/bin/javac`
-`sudo nano /etc/environment` 
-add `JAVA_HOME="/opt/jdk1.8.0_251/"` and then save and close (ctrl+O, enter, ctrl+X)
-`export JAVA_HOME="/opt/jdk1.8.0_251/"`
-`export JRE_HOME="/opt/jdk1.8.0_251/jre"`
-`export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin`
-`source /etc/environment`
-`echo $JAVA_HOME`
+
+    `scp -r ~/Desktop/jdk-8u251-linux-x64.tar.gz user@IP:~`
+
+    `ssh user@IP`
+
+    `sudo mv jdk-8u251-linux-x64.tar.gz /opt/`
+
+    `cd /opt`
+
+    `sudo tar xzf jdk-8u251-linux-x64.tar.gz`
+
+    `cd jdk1.8.0_251`
+
+    `sudo update-alternatives --install /usr/bin/java java`
+
+    `/opt/jdk1.8.0_251/bin/java 2`
+
+    `sudo update-alternatives --config java`
+
+    `sudo update-alternatives --install /usr/bin/jar jar`
+
+    `/opt/jdk1.8.0_251/bin/jar 2`
+
+    `sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar`
+
+    `sudo update-alternatives --set javac /opt/jdk1.8.0_251/bin/javac`
+
+    `sudo nano /etc/environment`
+
+    add `JAVA_HOME="/opt/jdk1.8.0_251/"` and then save and close (ctrl+O, enter, ctrl+X)
+
+    `export JAVA_HOME="/opt/jdk1.8.0_251/"`
+
+    `export JRE_HOME="/opt/jdk1.8.0_251/jre"`
+
+    `export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin`
+
+    `source /etc/environment`
+
+    `echo $JAVA_HOME`
 
 __3. Install Apache on the server and configure it as a proxy to Jetty__
+
 NB: this step may vary significantly depending on the used OS. In this case we have used Linux Debian 10. If you are using Linux CentOS, replace every occurrence of `apache2`  with `httpd`.
 
 * Install Apache and remove the default homepage index.html:
-`sudo apt install apache2`
-(or: `sudo yum -y install httpd`)
-`sudo service apache2 start`
-(or: `sudo service httpd start`)
-`unlink /var/www/html/index.html`
+
+    `sudo apt install apache2`
+
+    (or: `sudo yum -y install httpd`)
+
+    `sudo service apache2 start`
+
+    (or: `sudo service httpd start`)
+
+    `unlink /var/www/html/index.html`
 
 * Enable the Apache modules for reverse proxying:
-`cd /usr/lib/apache2/modules`
-`sudo a2enmod proxy_html`
-`sudo a2enmod proxy_http`
-(or: `sudo nano /etc/httpd/conf.modules.d/00-proxy.conf` and uncomment `LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`)
+
+    `cd /usr/lib/apache2/modules`
+
+    `sudo a2enmod proxy_html`
+
+    `sudo a2enmod proxy_http`
+
+    (or: `sudo nano /etc/httpd/conf.modules.d/00-proxy.conf` and uncomment `LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`)
 
 * Create an admin password:
-`sudo htpasswd -c /etc/apache2/.htpasswd admin`
+    `sudo htpasswd -c /etc/apache2/.htpasswd admin`
 
 * Edit the Apache configuration file to configure it as a proxy to Jetty and to restrict the access to the admin interface only to authorized users:
-`sudo nano /etc/apache2/sites-available/000-default.conf `
-(or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
-change `<VirtualHost *:80>` in `<VirtualHost *:*>`
+    `sudo nano /etc/apache2/sites-available/000-default.conf `
+
+    (or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
+
+    change `<VirtualHost *:80>` in `<VirtualHost *:*>`
+
 and add the following inside `<VirtualHost *:*>`:
-`ServerName localhost`
-`ProxyVia Off`
-`ProxyPreserveHost On`
-`ProxyRequests Off`
-`ProxyPass / http://localhost:9999/`
-`ProxyPassReverse / http://localhost:9999/`
-`<Location /admin>`
-    `AuthType Basic`
-    `AuthName "Restricted Content"`
-    `AuthUserFile /etc/apache2/.htpasswd`
-    `Require user admin`
-`</Location>`
-`<Location /solr>`
-    `AuthType Basic`
-    `AuthName "Restricted Content"`
-    `AuthUserFile /etc/apache2/.htpasswd`
-    `Require user admin`
-`</Location>`
-`<Location /openrdf-workbench>`
-    `AuthType Basic`
-    `AuthName "Restricted Content"`
-    `AuthUserFile /etc/apache2/.htpasswd`
-    `Require user admin`
-`</Location>`
+
+    ServerName localhost
+    ProxyVia Off
+    ProxyPreserveHost On
+    ProxyRequests Off
+    ProxyPass / http://localhost:9999/
+    ProxyPassReverse / http://localhost:9999/
+
+    <Location /admin>
+        AuthType Basic
+        AuthName "Restricted Content"
+        AuthUserFile /etc/apache2/.htpasswd
+        Require user admin
+    </Location>
+
+    <Location /solr>
+        AuthType Basic
+        AuthName "Restricted Content"
+        AuthUserFile /etc/apache2/.htpasswd
+        Require user admin
+    </Location>
+
+    <Location /openrdf-workbench>
+        AuthType Basic
+        AuthName "Restricted Content"
+        AuthUserFile /etc/apache2/.htpasswd
+        Require user admin
+    </Location>
+
 then save and close (ctrl+O, enter, ctrl+X)
+
 `sudo systemctl restart apache2`
 
 __4. Copy EFES folder into the server and move it into `/var/www/html`__
+
 `scp -r ~/Desktop/EFES user@IP:~`
+
 `ssh user@IP`
+
 `sudo mv ~/EFES /var/www/html`
 
 __5. If necessary, require permissions for executing `build.sh` and `ant`__
+
 `cd /var/www/html/EFES`
+
 `chmod 777 build.sh`
+
 `cd /var/www/html/EFES/sw/ant/bin`
+
 `chmod 777 ant`
 
 __6. Execute `build.sh` to start the EFES site__
+
 `ssh user@IP`
+
 `cd /var/www/html/EFES`
+
 `screen`
+
 `./build.sh`
+
 ctrl+A, ctrl+D
 
 Your EFES site is running now! You can now close the Terminal, because `screen` allows you to close it without stopping the process that is keeping the EFES site running.
 
 __7. Stop the EFES site (if ever needed)__
+
 `ssh user@IP`
+
 `screen -r`
+
 ctrl+C
+
 `exit`
 
 __8. Update the EFES site with rsync__
+
 `rsync -re ssh --progress --delete --exclude={'.git/','*.log','sw/jetty/temp'} ~/Desktop/EFES user@IP:~`
+
 `ssh user@IP`
+
 `screen -r`
+
 ctrl+C
+
 `rsync -r --progress --delete ~/EFES /var/www/html`
+
 `./build.sh`
+
 ctrl+A, ctrl+D
