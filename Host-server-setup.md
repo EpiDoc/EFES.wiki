@@ -1,4 +1,4 @@
-__Sample host server setup (for Mac OS X / Unix)__
+__Host server setup (step-by-step tutorial for Mac OS X / Unix)__
 
 __1. Get a host server__
 
@@ -67,7 +67,7 @@ __3. Install Apache on the server and configure it as a proxy to Jetty__
 
 NB: this step may vary significantly depending on the used OS. In this case we have used Linux Debian 10. If you are using Linux CentOS, replace every occurrence of `apache2`  with `httpd`.
 
-* Install Apache and remove the default homepage index.html:
+* Install Apache and remove the default homepage `index.html`:
 
     `sudo apt install apache2`
 
