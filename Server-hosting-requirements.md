@@ -25,3 +25,8 @@ Those are all things that are likely to require some form of shell access, and t
 * SSH and git to deploy updates onto the server
 
 (Thanks to Jamie Norrish and Miguel Vieira for the above comments.)
+
+
+
+
+For a step-by-step tutorial on the host server setup (using Jetty), see [here](https://github.com/EpiDoc/EFES/wiki/Host-server-setup).
