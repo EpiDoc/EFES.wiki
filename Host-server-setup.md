@@ -35,15 +35,11 @@ __2. Install Oracle Java Development Kit 8 (Oracle JDK 8) on the server and set 
 
     `cd jdk1.8.0_251`
 
-    `sudo update-alternatives --install /usr/bin/java java`
-
-    `/opt/jdk1.8.0_251/bin/java 2`
+    `sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_251/bin/java 2`
 
     `sudo update-alternatives --config java`
 
-    `sudo update-alternatives --install /usr/bin/jar jar`
-
-    `/opt/jdk1.8.0_251/bin/jar 2`
+    `sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_251/bin/jar 2`
 
     `sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar`
 
