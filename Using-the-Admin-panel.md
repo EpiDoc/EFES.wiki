@@ -27,6 +27,8 @@ On a smaller scale, harvesting in EFES is needed because it is closely tied up t
 
 Click on the "Harvest all (RDF)" button to harvest the RDF from all files from your project. Just like with indexing, it is possible to harvest individual files as well by clicking on the link next to any given file).
 
+**The harvesting fails if one or more xml files contain spaces in their names (e.g. 'doc 1.xml'): remember to avoid spaces inside the filenames or to replace them with underscores or hyphens ('doc1.xml', or 'doc_1.xml', or 'doc-1.xml').**
+
 
 ## Introspection
 The introspection feature of the Admin panel is extremely useful for visualising certain processes without having to look for them in the code of the sitemaps. It is mainly used for developing and testing new functionality and debugging.
