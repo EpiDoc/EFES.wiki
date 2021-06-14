@@ -145,9 +145,9 @@ __4b. Clone the EFES repository from GitHub into `/var/www/html`__
 
 `cd /var/www/html`
 
-`git init`
+`sudo git init`
 
-`git clone https://github.com/EpiDoc/EFES.git` (or the address of your fork/copy of the repository on GitHub)
+`sudo git clone https://github.com/EpiDoc/EFES.git` (or the address of your fork/copy of the repository on GitHub)
 
 __5. If necessary, require permissions for executing `build.sh` and `ant`__
 
@@ -211,7 +211,7 @@ __8b. Update the EFES site with `git pull`__
 
 ctrl+C
 
-`git pull`
+`sudo git pull`
 
 `./build.sh`
 
