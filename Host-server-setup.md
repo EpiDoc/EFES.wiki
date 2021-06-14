@@ -129,13 +129,25 @@ then save and close (ctrl+O, enter, ctrl+X)
 
 `sudo systemctl restart apache2`
 
-__4. Copy EFES folder into the server and move it into `/var/www/html`__
+__4. Copy or clone the EFES repository into the server__
+
+You can either copy the EFES repository from your computer (4a) or clone it from GitHub (4b).
+
+__4a. Copy the EFES repository into the server and move it into `/var/www/html`__
 
 `scp -r ~/Desktop/EFES user@IP:~`
 
 `ssh user@IP`
 
 `sudo mv ~/EFES /var/www/html`
+
+__4b. Clone the EFES repository from GitHub into `/var/www/html`__
+
+`cd /var/www/html`
+
+`git init`
+
+`git clone https://github.com/EpiDoc/EFES.git` (or the address of your fork/copy of the repository on GitHub)
 
 __5. If necessary, require permissions for executing `build.sh` and `ant`__
 
@@ -160,6 +172,7 @@ __6. Execute `build.sh` to start the EFES site__
 ctrl+A, ctrl+D
 
 Your EFES site is running now! You can now close the Terminal, because `screen` allows you to close it without stopping the process that is keeping the EFES site running.
+
 NB: once the site is running, you will have to re-create a new Sesame repository through the Admin interface (Admin > Components > Sesame > Admin > New repository > create new repository with Type 'In Memory Store RDF Schema and Direct Type Hierarchy' and ID 'kiln'), right after typing `http://localhost:9999/openrdf-sesame` in the 'Change Server' field and clicking on 'Change'.
 
 __7. Stop the EFES site (if ever needed)__
@@ -172,7 +185,9 @@ ctrl+C
 
 `exit`
 
-__8. Update the EFES site with rsync__
+__8. Update the EFES site with `rsync` or `git pull`__
+
+__8a. Update the EFES site with `rsync`__
 
 `rsync -re ssh --progress --delete --exclude={'.git/','*.log','sw/jetty/temp'} ~/Desktop/EFES user@IP:~`
 
@@ -183,6 +198,20 @@ __8. Update the EFES site with rsync__
 ctrl+C
 
 `rsync -r --progress --delete ~/EFES /var/www/html`
+
+`./build.sh`
+
+ctrl+A, ctrl+D
+
+__8b. Update the EFES site with `git pull`__
+
+`ssh user@IP`
+
+`screen -r`
+
+ctrl+C
+
+`git pull`
 
 `./build.sh`
 
