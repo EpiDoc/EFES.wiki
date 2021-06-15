@@ -196,7 +196,7 @@ Your EFES site is running now! You can now close the Terminal, because `screen` 
 
 NB: once the site is running, you will have to re-create a new Sesame repository through the Admin interface (Admin > Components > Sesame > Admin > New repository > create new repository with Type 'In Memory Store RDF Schema and Direct Type Hierarchy' and ID 'kiln'), right after typing `http://localhost:9999/openrdf-sesame` in the 'Change Server' field and clicking on 'Change'.
 
-__7. Stop the EFES site (if ever needed)__
+__7. Stop the EFES site (if needed)__
 
 `ssh user@IP`
 
@@ -224,7 +224,7 @@ ctrl+C
 
 ctrl+A, ctrl+D
 
-__8b. Update the EFES site with `git pull`__
+__8b. Update the EFES site with `git pull` (if cloned from GitHub)__
 
 `ssh user@IP`
 
@@ -237,3 +237,28 @@ ctrl+C
 `./build.sh`
 
 ctrl+A, ctrl+D
+
+__9. Set up a GitHub Action to update the site automatically from the GitHub repository (if cloned from GitHub)__
+* In the GitHub repository settings go to 'Secrets' and add three new repository settings: HOST (the host server IP), USERNAME and PASSWORD
+* Go to the GitHub Actions section and set up a new workflow. This will create the file .github/workflows/main.yml, in which to put the following content:
+```
+name: CI
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update site
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          password: ${{ secrets.PASSWORD }}
+          script: cd /var/www/html/EFES && sudo git pull
+```
+
+If you want also to automate the harvesting and indexing, at the end of the last line you can add ` && sudo curl http://IP/admin/rdf/harvest/all.html && sudo curl http://IP/admin/solr/index/all.html` (replacing IP with the host server IP); if curl is not installed, you can install it with `sudo apt-get install curl`.
