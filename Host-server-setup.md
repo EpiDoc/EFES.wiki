@@ -124,7 +124,7 @@ and add the following inside `<VirtualHost *:*>`:
         Satisfy Any
     </Location>
 
-    <Location />
+    <Location /openrdf-workbench>
         AuthType Basic
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
@@ -136,7 +136,7 @@ and add the following inside `<VirtualHost *:*>`:
 
 If you need to restrict the access to the site to authorized users only during construction, add also the following:
 
-    <Location /openrdf-workbench>
+    <Location />
         AuthType Basic
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
