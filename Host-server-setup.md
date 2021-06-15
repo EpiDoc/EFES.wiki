@@ -2,7 +2,7 @@ __Host server setup (step-by-step tutorial for Mac OS X / Unix)__
 
 __1. Get a host server__
 
-Usually the host server is provided by your institution. If you have not been provided with a host server, you can get one for example by using the Amazon Web Services (AWS). AWS allow you to create also a free instance, which could be useful for testing purposes. On AWS:
+Usually the host server is provided by your institution. If you have not been provided with a host server, you can get one for example by using the Amazon Web Services (AWS) or DigitalOcean. AWS allow you to create also a free instance, which could be useful for testing purposes. On AWS:
   * Create a free EC2 instance, for example with OS Amazon Linux AMI 2; choose a region; set a security group with inbound rule with type SSH, protocol TCP, port range 22, source Anywhere and a security group with inbound rule with type HTTP, protocol TCP, port range 80, source Anywhere; enable SSH connections on your computer, or disable the Firewall.
 
   * Create a static IP: Elastic IP > allocate new address > associate to instance.
@@ -12,7 +12,7 @@ Usually the host server is provided by your institution. If you have not been pr
 At this point you should have the following information:
 - __user__: your username for accessing the host server
 - __IP__: the host server IP
-- __EFES__: the name of your EFES folder; in this example we assume that it is located on the Desktop
+- __EFES__: the name of your EFES folder; in this example we assume that it is initially located on the Desktop of your computer
 - __key.pem__: the name of your private key (if you need one)
 - __path-to-folder-containing-key.pem__: the path to the folder where the private key is saved (if you have one)
 
@@ -22,81 +22,73 @@ __2. Install Oracle Java Development Kit 8 (Oracle JDK 8) on the server and set 
 
 * Download Oracle Java JDK 8 (in our case we downloaded jdk-8u251-linux-x64.tar.gz) from [https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and save it in your Desktop (NB: you will require an Oracle JDK license for using it for online distribution of the EFES site)
 * Execute the following commands in the Terminal:
+```
+scp -r ~/Desktop/jdk-8u251-linux-x64.tar.gz user@IP:~
+ssh user@IP
+sudo mv jdk-8u251-linux-x64.tar.gz /opt/
+cd /opt
+sudo tar xzf jdk-8u251-linux-x64.tar.gz
+cd jdk1.8.0_251
+sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_251/bin/java 2
+sudo update-alternatives --config java
+sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_251/bin/jar 2
+sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar
+sudo update-alternatives --set javac /opt/jdk1.8.0_251/bin/javac
+sudo nano /etc/environment
+```
+   add `JAVA_HOME="/opt/jdk1.8.0_251/"` and then save and close (ctrl+O, enter, ctrl+X)
 
-    `scp -r ~/Desktop/jdk-8u251-linux-x64.tar.gz user@IP:~`
-
-    `ssh user@IP`
-
-    `sudo mv jdk-8u251-linux-x64.tar.gz /opt/`
-
-    `cd /opt`
-
-    `sudo tar xzf jdk-8u251-linux-x64.tar.gz`
-
-    `cd jdk1.8.0_251`
-
-    `sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_251/bin/java 2`
-
-    `sudo update-alternatives --config java`
-
-    `sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_251/bin/jar 2`
-
-    `sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar`
-
-    `sudo update-alternatives --set javac /opt/jdk1.8.0_251/bin/javac`
-
-    `sudo nano /etc/environment`
-
-    add `JAVA_HOME="/opt/jdk1.8.0_251/"` and then save and close (ctrl+O, enter, ctrl+X)
-
-    `export JAVA_HOME="/opt/jdk1.8.0_251/"`
-
-    `export JRE_HOME="/opt/jdk1.8.0_251/jre"`
-
-    `export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin`
-
-    `source /etc/environment`
-
-    `echo $JAVA_HOME`
+```
+export JAVA_HOME="/opt/jdk1.8.0_251/"
+export JRE_HOME="/opt/jdk1.8.0_251/jre"
+export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin
+source /etc/environment`
+echo $JAVA_HOME
+```
 
 __3. Install Apache on the server and configure it as a proxy to Jetty__
 
 NB: this step may vary significantly depending on the used OS. In this case we have used Linux Debian 10. If you are using Linux CentOS, replace every occurrence of `apache2`  with `httpd`.
 
-* Install Apache and remove the default homepage `index.html`:
+* Install Apache:
 
-    `sudo apt install apache2`
+```
+sudo apt install apache2
+sudo service apache2 start
+```
+   or: 
+```
+sudo yum -y install httpd
+sudo service httpd start
+```
 
-    (or: `sudo yum -y install httpd`)
-
-    `sudo service apache2 start`
-
-    (or: `sudo service httpd start`)
-
-    `unlink /var/www/html/index.html`
+* Remove the default homepage index.html:
+```
+unlink /var/www/html/index.html
+```
 
 * Enable the Apache modules for reverse proxying:
-
-    `cd /usr/lib/apache2/modules`
-
-    `sudo a2enmod proxy_html`
-
-    `sudo a2enmod proxy_http`
-
-    (or: `sudo nano /etc/httpd/conf.modules.d/00-proxy.conf` and uncomment `LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`)
+```
+cd /usr/lib/apache2/modules
+sudo a2enmod proxy_html
+sudo a2enmod proxy_http
+```
+   (or: `sudo nano /etc/httpd/conf.modules.d/00-proxy.conf` and uncomment `LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`)
 
 * Create an admin password:
-    `sudo htpasswd -c /etc/apache2/.htpasswd admin`
+```
+sudo htpasswd -c /etc/apache2/.htpasswd admin
+```
 
 * Edit the Apache configuration file to configure it as a proxy to Jetty and to restrict the access to the admin interface only to authorized users:
-    `sudo nano /etc/apache2/sites-available/000-default.conf `
+```
+sudo nano /etc/apache2/sites-available/000-default.conf
+```
+   (or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
 
-    (or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
+   and add the following inside `<VirtualHost *:80>`:
 
-    change `<VirtualHost *:80>` in `<VirtualHost *:*>`
-
-and add the following inside `<VirtualHost *:*>`:
-
+```
     ServerName localhost
     ProxyVia Off
     ProxyPreserveHost On
@@ -133,9 +125,9 @@ and add the following inside `<VirtualHost *:*>`:
         Allow from IP
         Satisfy Any
     </Location>
-
-If you need to restrict the access to the site to authorized users only during construction, add also the following:
-
+```
+   If you need to restrict the access to the site to authorized users only during construction, add also the following:
+```
     <Location />
         AuthType Basic
         AuthName "Restricted Content"
@@ -145,10 +137,12 @@ If you need to restrict the access to the site to authorized users only during c
         Allow from IP
         Satisfy Any
     </Location>
+```
+   then save and close (ctrl+O, enter, ctrl+X)
 
-then save and close (ctrl+O, enter, ctrl+X)
-
-`sudo systemctl restart apache2`
+```
+sudo systemctl restart apache2
+```
 
 __4. Copy or clone the EFES repository into the server__
 
@@ -156,39 +150,37 @@ You can either copy the EFES repository from your computer (4a) or clone it from
 
 __4a. Copy the EFES repository into the server and move it into `/var/www/html`__
 
-`scp -r ~/Desktop/EFES user@IP:~`
-
-`ssh user@IP`
-
-`sudo mv ~/EFES /var/www/html`
+```
+scp -r ~/Desktop/EFES user@IP:~
+ssh user@IP
+sudo mv ~/EFES /var/www/html
+```
 
 __4b. Clone the EFES repository from GitHub into `/var/www/html`__
 
-`cd /var/www/html`
-
-`sudo git init`
-
-`sudo git clone https://github.com/EpiDoc/EFES.git` (or the address of your fork/copy of the repository on GitHub)
+```
+cd /var/www/html
+sudo git init
+sudo git clone https://github.com/EpiDoc/EFES.git
+```
+(or the address of your fork/copy of the repository on GitHub)
 
 __5. If necessary, require permissions for executing `build.sh` and `ant`__
-
-`cd /var/www/html/EFES`
-
-`chmod 777 build.sh`
-
-`cd /var/www/html/EFES/sw/ant/bin`
-
-`chmod 777 ant`
+```
+cd /var/www/html/EFES
+chmod 777 build.sh
+cd /var/www/html/EFES/sw/ant/bin
+chmod 777 ant
+```
 
 __6. Execute `build.sh` to start the EFES site__
 
-`ssh user@IP`
-
-`cd /var/www/html/EFES`
-
-`screen`
-
-`./build.sh`
+```
+ssh user@IP
+cd /var/www/html/EFES
+screen
+./build.sh
+```
 
 ctrl+A, ctrl+D
 
@@ -197,45 +189,45 @@ Your EFES site is running now! You can now close the Terminal, because `screen` 
 NB: once the site is running, you will have to re-create a new Sesame repository through the Admin interface (Admin > Components > Sesame > Admin > New repository > create new repository with Type 'In Memory Store RDF Schema and Direct Type Hierarchy' and ID 'kiln'), right after typing `http://localhost:9999/openrdf-sesame` in the 'Change Server' field and clicking on 'Change'.
 
 __7. Stop the EFES site (if needed)__
-
-`ssh user@IP`
-
-`screen -r`
-
+```
+ssh user@IP
+screen -r
+```
 ctrl+C
-
-`exit`
+```
+exit
+```
 
 __8. Update the EFES site with `rsync` or `git pull`__
 
 __8a. Update the EFES site with `rsync`__
 
-`rsync -re ssh --progress --delete --exclude={'.git/','*.log','sw/jetty/temp'} ~/Desktop/EFES user@IP:~`
-
-`ssh user@IP`
-
-`screen -r`
+```
+rsync -re ssh --progress --delete --exclude={'.git/','*.log','sw/jetty/temp'} ~/Desktop/EFES user@IP:~
+ssh user@IP
+screen -r
+```
 
 ctrl+C
 
-`rsync -r --progress --delete ~/EFES /var/www/html`
-
-`./build.sh`
+```
+rsync -r --progress --delete ~/EFES /var/www/html
+./build.sh
+```
 
 ctrl+A, ctrl+D
 
 __8b. Update the EFES site with `git pull` (if cloned from GitHub)__
 
-`ssh user@IP`
-
-`screen -r`
-
+```
+ssh user@IP
+screen -r
+```
 ctrl+C
-
-`sudo git pull`
-
-`./build.sh`
-
+```
+sudo git pull
+./build.sh
+```
 ctrl+A, ctrl+D
 
 __9. Set up a GitHub Action to update the site automatically from the GitHub repository (if cloned from GitHub)__
