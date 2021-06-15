@@ -109,6 +109,9 @@ and add the following inside `<VirtualHost *:*>`:
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
         Require user admin
+        Order allow,deny
+        Allow from IP
+        Satisfy Any
     </Location>
 
     <Location /solr>
@@ -116,13 +119,31 @@ and add the following inside `<VirtualHost *:*>`:
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
         Require user admin
+        Order allow,deny
+        Allow from IP
+        Satisfy Any
     </Location>
+
+    <Location />
+        AuthType Basic
+        AuthName "Restricted Content"
+        AuthUserFile /etc/apache2/.htpasswd
+        Require user admin
+        Order allow,deny
+        Allow from IP
+        Satisfy Any
+    </Location>
+
+If you need to restrict the access to the site to authorized users only during construction, add also the following:
 
     <Location /openrdf-workbench>
         AuthType Basic
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
         Require user admin
+        Order allow,deny
+        Allow from IP
+        Satisfy Any
     </Location>
 
 then save and close (ctrl+O, enter, ctrl+X)
