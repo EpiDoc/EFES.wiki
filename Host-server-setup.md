@@ -262,3 +262,5 @@ jobs:
 ```
 
 If you want also to automate the harvesting and indexing, at the end of the last line you can add ` && sudo curl http://IP/admin/rdf/harvest/all.html && sudo curl http://IP/admin/solr/index/all.html` (replacing IP with the host server IP); if curl is not installed, you can install it with `sudo apt-get install curl`.
+
+NB: this setup works with servers that can be accessed simply with username + password via SSH; if you use SSH keys or other more secure access modes, the setup of the GitHub Action will be more complex.
