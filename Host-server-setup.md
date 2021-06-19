@@ -118,6 +118,20 @@ sudo nano /etc/apache2/sites-available/000-default.conf
         Satisfy Any
     </Location>
 ```
+   If you prefer to restrict the access to the site to authorized users only during construction BUT also making certain pages public, add the following instead, specifying in `SetEnvIf` their URIs:
+```
+<Location ~ "/(.+?)/($|inscriptions|texts|indices|search|concordances)">
+    SetEnvIf Request_URI /inscriptions/0001.html noauth=1
+    AuthType Basic
+    AuthName "Restricted Content"
+    AuthUserFile /etc/apache2/.htpasswd
+    Require env noauth
+    Require user admin
+    Order allow,deny
+    Allow from IP
+    Satisfy any
+</Location>
+```
    then save and close (ctrl+O, enter, ctrl+X)
 
 ```
