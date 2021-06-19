@@ -96,27 +96,7 @@ sudo nano /etc/apache2/sites-available/000-default.conf
     ProxyPass / http://localhost:9999/
     ProxyPassReverse / http://localhost:9999/
 
-    <Location /admin>
-        AuthType Basic
-        AuthName "Restricted Content"
-        AuthUserFile /etc/apache2/.htpasswd
-        Require user admin
-        Order allow,deny
-        Allow from IP
-        Satisfy Any
-    </Location>
-
-    <Location /solr>
-        AuthType Basic
-        AuthName "Restricted Content"
-        AuthUserFile /etc/apache2/.htpasswd
-        Require user admin
-        Order allow,deny
-        Allow from IP
-        Satisfy Any
-    </Location>
-
-    <Location /openrdf-workbench>
+    <Location ~ "/(admin|solr|openrdf-workbench)">
         AuthType Basic
         AuthName "Restricted Content"
         AuthUserFile /etc/apache2/.htpasswd
