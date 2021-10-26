@@ -42,7 +42,7 @@ sudo nano /etc/environment
 export JAVA_HOME="/opt/jdk1.8.0_251/"
 export JRE_HOME="/opt/jdk1.8.0_251/jre"
 export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin
-source /etc/environment`
+source /etc/environment
 echo $JAVA_HOME
 ```
 
@@ -154,7 +154,6 @@ __4b. Clone the EFES repository from GitHub into `/var/www/html`__
 
 ```
 cd /var/www/html
-sudo git init
 sudo git clone https://github.com/EpiDoc/EFES.git
 ```
 (or the address of your fork/copy of the repository on GitHub)
