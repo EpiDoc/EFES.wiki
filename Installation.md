@@ -1,6 +1,6 @@
-1. Check you have Java 7 or 8 on your machine, and if not, download and install it from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+1. Check that you have Java 7 or 8 and a Java Development Kit (JDK) on your machine (e.g. following both 'Option 1' and 'Option 2' procedures that are explained [here](https://phoenixnap.com/kb/check-java-version-on-mac-windows), including the final step related to javac). If not, download and install the JDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html.
 1. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github if you have an account already.
-1. If you downloaded the ZIP file, unpack it in a directory of your choosing (e.g. on your Desktop, changing the folder name from 'EFES-master' into 'EFES').
+1. If you downloaded the ZIP file, [unzip it](https://www.hostinger.com/tutorials/how-to-unzip-files) in a directory of your choosing (e.g. on your Desktop), changing the folder name from 'EFES-master' into 'EFES'.
 1. Open up your Command prompt/Terminal.
 1. Start the EFES build process:
     1. Windows: 
