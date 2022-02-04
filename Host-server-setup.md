@@ -20,27 +20,27 @@ NB: If you are going to use a private key, before executing `scp` and `ssh` comm
 
 __2. Install Oracle Java Development Kit 8 (Oracle JDK 8) on the server and set `JAVA_HOME`__
 
-* Download Oracle Java JDK 8 (in our case we downloaded jdk-8u251-linux-x64.tar.gz) from [https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and save it in your Desktop (NB: you will require an Oracle JDK license for using it for online distribution of the EFES site)
+* Download Oracle Java JDK 8 (in our case we downloaded jdk-8u321-linux-x64.tar.gz) from [https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and save it in your Desktop (NB: you will require an Oracle JDK license for using it for online distribution of the EFES site)
 * Execute the following commands in the Terminal:
 ```
-scp -r ~/Desktop/jdk-8u251-linux-x64.tar.gz user@IP:~
+scp -r ~/Desktop/jdk-8u321-linux-x64.tar.gz user@IP:~
 ssh user@IP
-sudo mv jdk-8u251-linux-x64.tar.gz /opt/
+sudo mv jdk-8u321-linux-x64.tar.gz /opt/
 cd /opt
-sudo tar xzf jdk-8u251-linux-x64.tar.gz
-cd jdk1.8.0_251
-sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_251/bin/java 2
+sudo tar xzf jdk-8u321-linux-x64.tar.gz
+cd jdk1.8.0_321
+sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_321/bin/java 2
 sudo update-alternatives --config java
-sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_251/bin/jar 2
-sudo update-alternatives --set jar /opt/jdk1.8.0_251/bin/jar
-sudo update-alternatives --set javac /opt/jdk1.8.0_251/bin/javac
+sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_321/bin/jar 2
+sudo update-alternatives --set jar /opt/jdk1.8.0_321/bin/jar
+sudo update-alternatives --set javac /opt/jdk1.8.0_321/bin/javac
 sudo nano /etc/environment
 ```
-   add `JAVA_HOME="/opt/jdk1.8.0_251/"` and then save and close (ctrl+O, enter, ctrl+X)
+   add `JAVA_HOME="/opt/jdk1.8.0_321/"` and then save and close (ctrl+O, enter, ctrl+X)
 
 ```
-export JAVA_HOME="/opt/jdk1.8.0_251/"
-export JRE_HOME="/opt/jdk1.8.0_251/jre"
+export JAVA_HOME="/opt/jdk1.8.0_321/"
+export JRE_HOME="/opt/jdk1.8.0_321/jre"
 export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin
 source /etc/environment
 echo $JAVA_HOME
@@ -48,7 +48,7 @@ echo $JAVA_HOME
 
 __3. Install Apache on the server and configure it as a proxy to Jetty__
 
-NB: this step may vary significantly depending on the used OS. In this case we have used Linux Debian 10. If you are using Linux CentOS, replace every occurrence of `apache2`  with `httpd`.
+NB: this step may vary significantly depending on the used OS. The current instructions work for Linux Debian and Ubuntu. If you are using Linux CentOS, replace every occurrence of `apache2`  with `httpd`.
 
 * Install Apache:
 
@@ -160,10 +160,8 @@ sudo git clone https://github.com/EpiDoc/EFES.git
 
 __5. If necessary, require permissions for executing `build.sh` and `ant`__
 ```
-cd /var/www/html/EFES
-chmod 777 build.sh
-cd /var/www/html/EFES/sw/ant/bin
-chmod 777 ant
+chmod 777 /var/www/html/EFES/build.sh
+chmod 777 /var/www/html/EFES/sw/ant/bin/ant
 ```
 
 __6. Execute `build.sh` to start the EFES site__
