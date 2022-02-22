@@ -11,6 +11,7 @@ This will start Jetty - a webserver that can support all the components of EFES 
 <br>Where you can find the Indexing:<br>
 <br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES-Index_all.png)
  * You should now be able to see a list of your XML files when you open the [Inscriptions](http://127.0.0.1:9999/en/inscriptions/) page.
+ * If you are not able to see your files contents after clicking on them, it may be because their `<TEI>` root element has an `@xml:lang` attribute value different from the one of the default language (en): in this case, you can change it to `xml:lang="en"`(or delete the `@xml:lang` attribute, or change the EFES default language in `<default-display-language>` at ca. line 106 of `webapps/ROOT/sitemaps/config.xmap` file).
 
 
 ## Configuring EpiDoc XML display
