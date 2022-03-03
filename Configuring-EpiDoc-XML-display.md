@@ -1,4 +1,4 @@
-EFES uses the Epidoc example XSLT for HTML display. The parameters are customized in the **config.xmap** sitemap that lives in **webapps/ROOT/sitemaps**. This is done by changing the content of the epidoc-related global variables (c. line 80 in the file):
+EFES uses the Epidoc example XSLT for HTML display. The parameters are customized in the **config.xmap** sitemap that lives in **webapps/ROOT/sitemaps**. This is done by changing the content of the epidoc-related global variables (c. line 127 in the file):
 ```xml
     <epidoc-edition-type>interpretive</epidoc-edition-type>
     <epidoc-edn-structure>iospe</epidoc-edn-structure>
