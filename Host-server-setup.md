@@ -177,7 +177,7 @@ ctrl+A, ctrl+D
 
 Your EFES site is running now! You can now close the Terminal, because `screen` allows you to close it without stopping the process that is keeping the EFES site running.
 
-NB: once the site is running, you will have to re-create a new Sesame repository through the Admin interface (Admin > Components > Sesame > Admin > New repository > create new repository with Type 'In Memory Store RDF Schema and Direct Type Hierarchy' and ID 'kiln'), right after typing `http://localhost:9999/openrdf-sesame` in the 'Change Server' field and clicking on 'Change'.
+NB: once the site is running, you will have to re-create a new Sesame repository through the Admin interface (Admin > Components > Sesame > Admin > New repository > create new repository with Type 'In Memory Store RDF Schema and Direct Type Hierarchy' and ID 'kiln'), right after typing `http://localhost:9999/openrdf-sesame` (or `http://IP:80/openrdf-sesame`, or `http://IP:80/rdf4j-server` if using Kiln) in the 'Change Server' field and clicking on 'Change'.
 
 __7. Stop the EFES site (if needed)__
 ```
