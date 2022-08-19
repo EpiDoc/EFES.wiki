@@ -3,3 +3,5 @@ EFES comes with support for bibliographic concordance that lists all of the insc
 Once bibliography.xml is indexed through Admin, all of the epidoc documents are linked up to the references in the master file, much like with the indices. 
 
 The stylesheet that deals with display is called **bibliography-to-concordance-html.xsl** and it lives in **webapps/ROOT/stylesheets/authority**. The display of the actual bibliographic references needs to be customized according to your preferences.
+
+Other XSL/XML files that you may want to edit to adjust the concordance display are **concordance-bibliography-to-solr.xsl** (in **webapps/ROOT/stylesheets/solr**), **concordance-bibliography.xml** and **concordance-bibliography-item.xml** (in **webapps/ROOT/assets/templates**), and **concordance-bibliography.xml** (in **webapps/ROOT/assets/queries/solr**).
