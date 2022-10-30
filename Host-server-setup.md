@@ -84,7 +84,7 @@ sudo htpasswd -c /etc/apache2/.htpasswd admin
 ```
 sudo nano /etc/apache2/sites-available/000-default.conf
 ```
-   (or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
+   (or: `sudo nano /etc/httpd/sites-available/000-default.conf`; or: `sudo nano /etc/httpd/httpd.conf`; or: `sudo nano /usr/local/etc/httpd/httpd.conf`)
 
    and add the following inside `<VirtualHost *:80>`:
 
@@ -137,6 +137,8 @@ sudo nano /etc/apache2/sites-available/000-default.conf
 ```
 sudo systemctl restart apache2
 ```
+
+   (or: `systemctl restart httpd`)
 
 __4. Copy or clone the EFES repository into the server__
 
