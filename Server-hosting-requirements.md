@@ -15,7 +15,7 @@ I do have some documentation for pre-EFES Kiln that includes some bits where con
 * Copying solr.xml configuration file into Tomcat's conf directory (outside of webapps)
 * Linking Kiln's webapps directory into Tomcat, removing the latter's existing webapps directory (necessary if you want to use a clone of the repository).
 
-Those are all things that are likely to require some form of shell access, and that a web hosting provider is unlikely to do themselves. (Note however that most of these points assume the use of Tomcat, whether Jetty is the default server shipped with EFES, and should be both simpler and adequate for deployment needs.)
+Those are all things that are likely to require some form of shell access, and that a web hosting provider is unlikely to do themselves. (Note however that most of these points assume the use of Tomcat, while Jetty is the default server shipped with EFES, and should be both simpler and adequate for deployment needs.)
 
 2) In case it helps this is how we (viz. King's Digital Lab) currently do it for our projects:
 
