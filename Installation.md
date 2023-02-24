@@ -19,8 +19,8 @@
 <br>At this point, many messages will appear in the Terminal, among which "Development server is running at http://127.0.0.1:9999/".
 
 6. Visit http://127.0.0.1:9999/ with your web browser. You’ll see a “Welcome to EFES” page (NB: be patient, since it can take dozens of seconds for server initialisation to complete)
-7. Congratulations! EFES is now all set up. You can start filling in your content. **Remember to keep Jetty running on your Terminal/Command Line while working on EFES.**
-8. In your file navigator navigate to /webapps/ROOT/content/xml/epidoc/. This is where you will put your EpiDoc XML files. When you first install EFES, this folder will contain 15 example EpiDoc files to help you start off. (NB: to be able to see the files, you will need to [create an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) first)<br>
+7. Congratulations! EFES is now all set up. You can start filling in your content. **Remember to keep Jetty running on your Terminal/Command Line while working on EFES.** To stop EFES: either type Ctrl+C in the Terminal or close it.
+8. In your file navigator navigate to /webapps/ROOT/content/xml/epidoc/. This is where you will put your EpiDoc XML files. When you first install EFES, this folder will contain several sample EpiDoc files to help you start off. (NB: to be able to see the files, you will need to [create an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) first)<br>
 <br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_folder_structure.png)<br>
 
 
