@@ -1,11 +1,6 @@
-EFES comes with the basic indices that might be desired in an epigraphic project created out-of-the box:
+EFES comes with some basic indices that might be desired in an epigraphic project created out-of-the box, among which those for Symbols, Abbreviations, Fragments, Numerals, Words, Lemmata. Indices can optionally linked to [authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
 
-* Symbols
-* Abbreviations
-* Fragments
-* Numerals
-* Words
-* Lemmata
+NB: after each change to XSL files, restart EFES from the Command Line and then re-harvest (if authority lists are used) and re-index all files through Admin.
 
 These indices are listed in the file **epidoc.xml** that lives in **webapps/ROOT/content/xml/indices/**. Every individual index is contained within a ```<div>``` with an _xml:id_. The ```<div type="head">``` is the title of the index, and the items within ```<div type="heading">``` are the headings of the table. Additional information in prose can be added in a `<div type="notes">` with a list of items.
 
@@ -29,12 +24,21 @@ These indices are listed in the file **epidoc.xml** that lives in **webapps/ROOT
    </div>
    ```
 
-
 # Removing indices
 
 If you would like to remove any of these pre-existing indices from your project, simply comment out the ```<div>``` containing the respective index by putting `<!--` before and `-->` after it and reindex through Admin.
 
 <br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Comment-out.PNG)
+
+
+
+# Editing existing indices
+To change which element contents or attribute values are displayed for each indexed item, the stylesheet in **webapps/ROOT/stylesheets/solr/** should be edited (see below).
+
+To change indices headings, **webapps/ROOT/content/indices/epidoc.xml** should be edited (see below); the [menu](https://github.com/EpiDoc/EFES/wiki/Customizing-the-menu) entries should be changed accordingly.
+
+To hide specific index columns, comment out the corresponding ```<item>``` in ROOT/content/xml/indices/epidoc.xml and the corresponding ```<field>``` in the stylesheet in **webapps/ROOT/stylesheets/solr/**.
+
 
 # Creating indices
 
@@ -110,3 +114,12 @@ In order to then display the new information stored in Solr, we need to change *
 In the end we need to reindex our inscriptions from Admin in order to extract and store the information that will feed the new index.
 
 It is important to remember that sometimes caching causes problems. We can check whether our indexing has gone fine by supplying the url in the browser with “?cocoon-view=content”. This will show us whether we are getting the information that we’ve indexed from solr. If so, probably there is a problem with the displaying part. We can go around this by changing the timestamp on the imported stylesheet indices-epidoc.xsl - add and remove a space and save it again and this should resolve the problem.
+
+
+# Creating TEI indices in Kiln
+* in ROOT/assets/menu/main.xml in the index-related part replace in @params ‘epidoc’ with ‘tei’
+* create files ROOT/content/xml/indices/tei.xml, ROOT/stylesheets/tei/indices-tei.xsl, ROOT/stylesheets/solr/tei-index-utils.xsl, ROOT/assets/templates/index-tei.xml
+* in ROOT/stylesheets/solr/epidoc-*name*-index-to-solr.xsl replace ‘epidoc’ with ‘tei’ in file names; inside the files replaces ‘epidoc-index-utils.xsl’ with ‘tei-index-utils.xsl’
+* in ROOT/assets/templates/index-epidoc-*name*.xml replace ‘epidoc’ with ‘tei’ in file names; inside the files replace ‘index-epidoc.xml’ with ‘index-tei.xml’
+* in ROOT/assets/templates/index-tei.xml replace ‘indices-epidoc.xsl’ with ‘indices-tei.xsl’
+* remove file ROOT/content/xml/epidoc/indices/epidoc.xml
