@@ -25,7 +25,7 @@ If you would like to remove any of the existing facets, you could simply comment
 
 ## Renaming facets
 
-To rename facets, provide translations in `webapps/ROOT/assets/translations/messages_xx.xml`, using as value of `@key` 'facet-' followed by the facet name, e.g. `<message key="facet-source_repository">Repository</message>`.
+To rename facets, provide [translations](https://github.com/EpiDoc/EFES/wiki/Multilingual-sites----adding-translations) in `webapps/ROOT/assets/translations/messages_xx.xml`, using as value of `@key` 'facet-' followed by the facet name, e.g. `<message key="facet-source_repository">Repository</message>`.
 
 ## Creating facets
 
