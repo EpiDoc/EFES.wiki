@@ -1,4 +1,4 @@
-EFES comes with some basic indices that might be desired in an epigraphic project created out-of-the box, among which those for Symbols, Abbreviations, Fragments, Numerals, Words, Lemmata. Indices can optionally linked to [authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
+EFES comes with some basic indices that might be desired in an epigraphic project created out-of-the box, among which those for Symbols, Abbreviations, Fragments, Numerals, Words, Lemmata. Indices can be optionally linked to [authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists).
 
 NB: after each change to XSL files, restart EFES from the Command Line and then re-harvest (if authority lists are used) and re-index all files through Admin.
 
