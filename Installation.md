@@ -28,3 +28,4 @@
 * The command **cd ...** above will work only if the 'EFES' folder has been saved directly on your Desktop (and not, e.g., inside another folder on your Desktop); if the folder has been saved in a different position, in the command above replace "Desktop" with the actual path of the EFES folder.
 * If the Terminal returns error messages concerning authorisation problems, type the following command in the Terminal and then press Enter: **chmod +x build.sh**
 * If the Terminal returns error messages concerning Java, go back to step 1 and ensure that you have installed the correct Java/JDK version.
+* Sometimes to apply changes it is needed to emtpy the browser cache, or to stop and restart EFES from the Terminal.
