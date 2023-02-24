@@ -18,6 +18,8 @@ EFES comes with the following facets already created:
 * Support material
 * Support object - type
 
+Facets can be optionally linked to [authority lists](https://github.com/EpiDoc/EFES/wiki/Authority-lists). Some of the pre-existing facets - e.g. support material, place of origin - require the use of authority lists; to use them without authority lists, edit them in **tei-to-solr.xsl** (see below).
+
 ## Removing facets
 
 If you would like to remove any of the existing facets, you could simply comment out or delete the ```<facet.field>``` element containing the facet from **facet_query.xml** in **webapps/ROOT/assets/queries/solr/**. This file defines the search query sent to Solr. Therefore by removing a ```<facet.field>``` from it Solr will no longer facet on that field.
