@@ -13,3 +13,5 @@ EFES uses the Epidoc example XSLT for HTML display. The parameters are customize
 A list of all possible values can be found in webapps/ROOT/kiln/stylesheets/epidoc/README.txt.
 
 More extensive customisation of EpiDoc XSLT can be done by adding XSLT code to **webapps/ROOT/stylesheets/epidoc/start-edition.xsl** that overrides or extends the XSLT templates in **webapps/ROOT/kiln/stylesheets/epidoc**.
+
+The `<epidoc-edition-type>` parameter is currently overridden by what is specified in the [edition structure template](https://github.com/EpiDoc/EFES/wiki/Creating-a-new-edition-structure-template).
