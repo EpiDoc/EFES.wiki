@@ -1,5 +1,10 @@
-The EFES framework comprises of many folders and files, the sheer number of which could be intimidating. A vast amount of these files are necessary for internal processes and should not need to be modified by the user. Below is the structure and file layout in EFES; note that the folders/files in bold are those that the non-technical user should focus their attention on when they customize EFES for their project.
+On EFES the work happens on two levels:
+* EFES folder on user's computer: where the files to be edited are, and where new files can be added; to edit the files, you need to use an (XML) editor on your computer
+* browser interface (http://127.0.0.1:9999/): mainly to see the outcome and to use Admin functions (e.g. harvesting and indexing)
 
+The EFES folder comprises of many folders and files, the sheer number of which could be intimidating. A vast amount of these files are necessary for internal processes and should not need to be modified by the user. The file structure should not be modified, and the folder and file names - which are case-sensitive - should not be changed. Do not create subfolders, especially in 'epidoc' folder.
+
+Below is the structure and file layout in EFES; note that the folders/files in bold are those that the non-technical user should focus their attention on when they customize EFES for their project.
 
 * build.bat — Ant startup script for Windows.
 * build.sh — Ant startup script for Mac OS X/Linux.
@@ -62,3 +67,7 @@ The EFES framework comprises of many folders and files, the sheer number of whic
     * **solr — Searching framework.**
         * **conf**
             * **schema.xml — Definition of fields etc.**
+
+*Troubleshooting*
+- If the webapps/ROOT/content/xml/tei folder is missing, it should be created manually.
+- If using Kiln, the webapps/ROOT/content/xml/epidoc folder should be created manually, otherwise the indexing will fail.
