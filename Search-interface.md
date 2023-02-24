@@ -2,6 +2,8 @@
 
 Thanks to the functionality provided by Solr, EFES comes with an inbuilt search engine that can perform lemma searches (provided you have lemmatized your inscriptions before uploading them into EFES), grouped searches and boolean queries. 
 
+To customise the search interface, you can edit **webapps/ROOT/assets/templates/search.xml** and **webapps/ROOT/stylesheets/solr/results-to-html.xsl**.
+
 
 # Facets
 
