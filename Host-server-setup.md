@@ -223,7 +223,9 @@ sudo git pull
 ```
 ctrl+A, ctrl+D
 
-__9. Set up a GitHub Action to update the site automatically from the GitHub repository (if cloned from GitHub)__
+__9. Update the site automatically from the GitHub repository (if cloned from GitHub)__
+
+__9a. Set up a GitHub Action to update the site__
 * In the GitHub repository settings go to 'Secrets' and add three new repository settings: HOST (the host server IP), USERNAME and PASSWORD
 * Go to the GitHub Actions section and set up a new workflow. This will create the file .github/workflows/main.yml, in which to put the following content:
 ```
@@ -249,6 +251,20 @@ jobs:
 If you want also to automate the harvesting and indexing, at the end of the last line you can add ` && sudo curl http://IP/admin/rdf/harvest/all.html && sudo curl http://IP/admin/solr/index/all.html` (replacing IP with the host server IP); if curl is not installed, you can install it with `sudo apt-get install curl`.
 
 NB: this setup works with servers that can be accessed simply with username + password via SSH; if you use SSH keys or other more secure access modes, the setup of the GitHub Action will be more complex.
+
+__9b. Use crontab to update the site__
+* Install crontab
+* Run `sudo crontab -e` and add the following:
+
+`/5 * * * * cd /var/www/html/EFES && sudo git pull` (to pull changes from GitHub, e.g. every 5 minutes)
+
+`1 1 * * * curl http://USERNAME:PASSWORD@IP/admin/rdf/harvest/all.html` (to reharvest once a day e.g. at 1:01)
+
+`3 1 * * * curl http://USERNAME:PASSWORD@IP/admin/solr/index/all.html` (to reindex once a day e.g. at 1:03)
+
+`@reboot sudo sh /var/www/html/EFES/build.sh` (restart after reboot)
+
+`sudo` may not be required. If required, to allow crontab to execute commands as sudo without inserting the password, run `sudo visudo` and add at end `$USER ALL=(ALL) NOPASSWD: ALL`.
 
 __10. Configure SSL__
 
