@@ -1,10 +1,10 @@
 #### Core project team
 
- * Gabriel Bodard (Reader in Digital Classics, Institute of Classical Studies, University of London): Principal Investigator
+ * Gabriel Bodard (Institute of Classical Studies, University of London): Principal Investigator
  * Jamie Norrish (Wellington, New Zealand, author of the Kiln platform): developer
  * Polina Yordanova (Sofia, Bulgaria/Institute of Classical Studies): design, specification, training, and user documentation
  * Simona Stoyanova (Institute of Classical Studies/Inscriptions of Roman Cyrenaica): training and documentation
- * Irene Vagionakis (University of Bologna/Cretan Institutional Inscriptions/Inscriptions of Roman Cyrenaica): development, training and documentation
+ * Irene Vagionakis (University of Bologna/Cretan Institutional Inscriptions/Inscriptions of Roman Cyrenaica/Tripolitania/Aphrodisias): development, training and documentation
 
 #### Funder
 
