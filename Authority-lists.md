@@ -2,7 +2,7 @@
 Authority files are xml documents that we use to keep separate lists of controlled vocabularies, ontologies, etc.  They serve us as a reference where we can give unique ids to various frequently mentioned items such as materials, repositories, divine beings. We can provide extra information for these items in the authority lists that does not otherwise fit in the EpiDoc xml files, such as translations in different languages or synonyms, for example. Keeping this information stored elsewhere saves a lot of time and effort in encoding the EpiDoc files, as we could simply reference the unique id, and it is consistent with the principle of not repeating oneself. Exporting the information contained in the authority files into RDF helps the exchange of data between different projects using their own vocabulary as RDF is not language dependent.
 
 # How do we write them - markup
-The authority files live in `webapps/ROOT/content/authority`, which as of the moment of installation contains 11 example files taken from the IOSPE project. We can fill these files with data from our own project, or use them as templates to create new files for any categories we want to have a reference with. The authority itself has TEI markup. The supported markup is: 
+The authority files live in `webapps/ROOT/content/xml/authority`, which as of the moment of installation contains 11 example files taken from the IOSPE project. We can fill these files with data from our own project, or use them as templates to create new files for any categories we want to have a reference with. The authority itself has TEI markup. The supported markup is: 
 
 * tei:person, tei:person/tei:persName
 * tei:place, tei:place/tei:placeName
