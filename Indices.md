@@ -35,7 +35,7 @@ If you would like to remove any of these pre-existing indices from your project,
 # Editing existing indices
 To change which element contents or attribute values are displayed for each indexed item, the stylesheet in **webapps/ROOT/stylesheets/solr/** should be edited (see below).
 
-To change indices headings, **webapps/ROOT/content/indices/epidoc.xml** should be edited (see below); the [menu](https://github.com/EpiDoc/EFES/wiki/Customizing-the-menu) entries should be changed accordingly.
+To change indices headings, **webapps/ROOT/content/xml/indices/epidoc.xml** should be edited (see below); the [menu](https://github.com/EpiDoc/EFES/wiki/Customizing-the-menu) entries should be changed accordingly.
 
 To hide specific index columns, comment out the corresponding ```<item>``` in ROOT/content/xml/indices/epidoc.xml and the corresponding ```<field>``` in the stylesheet in **webapps/ROOT/stylesheets/solr/**.
 
@@ -44,7 +44,7 @@ To hide specific index columns, comment out the corresponding ```<item>``` in RO
 
 **If you would like to create a new index**, here are the steps you need to follow:
 
-1. In **webapps/ROOT/content/indices/epidoc.xml** create a new `<div>` with an id for the index. Its child should be a ```<div type=”headings”>``` containing a list of <item> elements - the headings of the columns.
+1. In **webapps/ROOT/content/xml/indices/epidoc.xml** create a new `<div>` with an id for the index. Its child should be a ```<div type=”headings”>``` containing a list of <item> elements - the headings of the columns.
 2. Create a new stylesheet **epidoc-*-index-to-solr.xsl** in **webapps/ROOT/stylesheets/solr** by copying an existing one and changing the xpath to match the markup.
     * If it requires extra fields (additional columns), define them in **webapps/solr/conf/schema.xml**
     * If you’ve changed anything in schema.xml - **Restart EFES**!!!
