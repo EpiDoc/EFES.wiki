@@ -2,6 +2,10 @@
 
 EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. For finer customization some basic understanding of XSLT and XPath might be useful, although in reality the infrastructure of the platform has been laid in such a way that by copying and pasting preexisting code one can find their way around by only committing minor changes where relevant.
 
+## If this is your first time installing EFES
+
+* See [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
+
 ## Prerequisites
 
 There are a few assumptions on the basis of which EFES has been built. If you would like to use EFES "out of the box", you should take care that:
