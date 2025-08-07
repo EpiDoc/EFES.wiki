@@ -1,6 +1,6 @@
 1. Check that you have Java 7 or 8 (sometimes referred to also as '1.7' and '1.8') and a Java Development Kit (JDK) on your machine (e.g. following both 'Option 1' and 'Option 2' procedures that are explained [here](https://phoenixnap.com/kb/check-java-version-on-mac-windows), including the final step related to javac). If not, download and install the JDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html.
-2. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github if you have an account already.
-3. If you downloaded the ZIP file, [unzip it](https://www.hostinger.com/tutorials/how-to-unzip-files) in a directory of your choosing (e.g. on your Desktop), changing the folder name from 'EFES-master' into 'EFES'.
+2. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github (or from your own [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of the repository) if you have an account already.
+3. If you downloaded the ZIP file, [unzip it](https://www.hostinger.com/tutorials/how-to-unzip-files) in a directory of your choosing (e.g. on your Desktop), changing the folder name from 'EFES-master' to 'EFES'. See below on including **EpiDoc Stylesheets** in your EFES install.
 4. Open up your Command prompt/Terminal:
     1. Windows: in the search box in the Start menu type: **cmd**
     2. GNU/Linux or Mac OS X: in the search box in the Menu bar on top type: **terminal**
@@ -23,6 +23,14 @@
 8. In your file navigator navigate to /webapps/ROOT/content/xml/epidoc/. This is where you will put your EpiDoc XML files. When you first install EFES, this folder will contain several sample EpiDoc files to help you start off. (NB: to be able to see the files, you will need to [create an RDF repository](https://github.com/EpiDoc/EFES/wiki/Creating-an-RDF-repository) first)<br>
 <br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_folder_structure.png)<br>
 
+### To include the EpiDoc XSLT Stylesheets in your EFES instance:
+
+1. If you have cloned EFES using GitHub Desktop
+   - Do nothing. The stylesheets will already have been cloned into `webapps/ROOT/kiln/stylesheets/epidoc` for you from the submodule
+2. If you have cloned EFES using Git from the commandline/terminal/bash:
+   - Navigate into the EFES folder, and type the command `git submodule update --init` . This will clone the submodule for you as per (1) above.
+3. If you have downloaded a static version of EFES as a ZIP from Github:
+   - Download the ZIP of the EpiDoc Stylesheers from https://github.com/EpiDoc/Stylesheets/, extract the ZIP archive into a new folder, and copy the contents of this folder into `webapps/ROOT/kiln/stylesheets/epidoc` in your EFES instance.
 
 ### Troubleshooting
 * The command **cd ...** above will work only if the 'EFES' folder has been saved directly on your Desktop (and not, e.g., inside another folder on your Desktop); if the folder has been saved in a different position, in the command above replace "Desktop" with the actual path of the EFES folder.
