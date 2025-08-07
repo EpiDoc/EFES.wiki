@@ -22,6 +22,15 @@ In case your project treats any of the aforementioned aspects differently, the s
 1. Index newly added files through the Admin panel on the site. 
 1. View HTML versions of your XML files at http://127.0.0.1:9999/en/inscriptions/.
 
+### To include the EpiDoc XSLT Stylesheets in your EFES instance:
+
+1. If you have cloned EFES using GitHub Desktop
+   - Do nothing. The stylesheets will already have been cloned into `webapps/ROOT/kiln/stylesheets/epidoc` for you from the submodule
+2. If you have cloned EFES using Git from the commandline/terminal/bash:
+   - Navigate into the EFES folder, and type the command `git submodule update --init` . This will clone the submodule for you as per (1) above.
+3. If you have downloaded a static version of EFES as a ZIP from Github:
+   - Download the ZIP of the EpiDoc Stylesheers from https://github.com/EpiDoc/Stylesheets/, extract the ZIP archive into a new folder, and copy the contents of this folder into `webapps/ROOT/kiln/stylesheets/epidoc` in your EFES instance.
+
 ## Tutorial pages
 The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snippets of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
 
