@@ -1,6 +1,6 @@
-## Before you start...
+## Before you start
 
-EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. For finer customization some basic understanding of XSLT and XPath might be useful, although in reality the infrastructure of the platform has been laid in such a way that by copying and pasting preexisting code one can find their way around by only committing minor changes where relevant.
+EFES is designed to be easy to deploy by an epigraphist, papyrologist or historian with good working knowledge of EpiDoc and TEI XML, but no prior experience of computer programming, software development, or web design. For finer customisation some basic understanding of XSLT and XPath might be useful, although in reality the infrastructure of the platform has been laid in such a way that by copying and pasting preexisting code one can find their way around by only committing minor changes where relevant.
 
 ## If this is your first time installing EFES
 
@@ -15,7 +15,7 @@ There are a few assumptions on the basis of which EFES has been built. If you wo
 - your images can be in any image format, but currently only jpeg files are processed into thumbnails;
 - if you are running a multilingual project, your multilingual metadata is contained in repeated elements with _@xml:lang_.
 
-In case your project treats any of the aforementioned aspects differently, the sitemaps need to be modified to reflect your methods.
+In the case your project treats any of the aforementioned aspects differently, the sitemaps will need to be modified to reflect your methods.
 
 ## Quickstart
 1. [Download](https://github.com/EpiDoc/EFES/archive/master.zip) or clone the EFES code from the GitHub repository.
@@ -31,12 +31,12 @@ In case your project treats any of the aforementioned aspects differently, the s
 1. If you have cloned EFES using GitHub Desktop
    - Do nothing. The stylesheets will already have been cloned into `webapps/ROOT/kiln/stylesheets/epidoc` for you from the submodule
 2. If you have cloned EFES using Git from the commandline/terminal/bash:
-   - Navigate into the EFES folder, and type the command `git submodule update --init` . This will clone the submodule for you as per (1) above.
+   - Navigate to the EFES folder, and type the command `git submodule update --init` . This will clone the submodule for you as per (1) above.
 3. If you have downloaded a static version of EFES as a ZIP from Github:
-   - Download the ZIP of the EpiDoc Stylesheers from https://github.com/EpiDoc/Stylesheets/, extract the ZIP archive into a new folder, and copy the contents of this folder into `webapps/ROOT/kiln/stylesheets/epidoc` in your EFES instance.
+   - Download the ZIP of the EpiDoc Stylesheets from https://github.com/EpiDoc/Stylesheets/, extract the ZIP archive into a new folder, and copy the contents of this folder (c. 140 individual .xsl files etc.) into `webapps/ROOT/kiln/stylesheets/epidoc` in your EFES instance.
 
 ## Tutorial pages
-The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snippets of code blocks and are designed to be sufficient for the inexperienced user. We will be continuously improving and enriching the user guide which currently covers the following topics:
+The following tutorial pages are directed both towards people who have attended an EFES workshop and need to refresh their knowledge with a quick reference list, **and** towards those whose first encounter with EFES would be this user documentation, and therefore provide detailed step-by-step explanations with snippets of code blocks, and are designed to be sufficient for the inexperienced user. The user guide is under development, and suggestions for improvement are welcome. The guide currently covers the following topics:
 
  * [Installing EFES for the first time](https://github.com/EpiDoc/EFES/wiki/Installation)
  * [Using the Admin panel](https://github.com/EpiDoc/EFES/wiki/Using-the-Admin-panel) - indexing and harvesting, introspection
