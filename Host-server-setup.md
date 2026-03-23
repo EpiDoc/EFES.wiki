@@ -30,10 +30,13 @@ cd /opt
 sudo tar xzf jdk-8u321-linux-x64.tar.gz
 cd jdk1.8.0_321
 sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_321/bin/java 2
-sudo update-alternatives --config java
 sudo update-alternatives --install /usr/bin/jar jar /opt/jdk1.8.0_321/bin/jar 2
+sudo update-alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_321/bin/javac 2
+
 sudo update-alternatives --set jar /opt/jdk1.8.0_321/bin/jar
 sudo update-alternatives --set javac /opt/jdk1.8.0_321/bin/javac
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
 sudo nano /etc/environment
 ```
    add `JAVA_HOME="/opt/jdk1.8.0_321/"` and then save and close (ctrl+O, enter, ctrl+X)
