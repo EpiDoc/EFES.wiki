@@ -45,7 +45,14 @@ export JAVA_HOME="/opt/jdk1.8.0_321/"
 export JRE_HOME="/opt/jdk1.8.0_321/jre"
 export PATH=$PATH:$JAVA_HOME/bin:$JRE_HOME/bin
 source /etc/environment
+```
+
+To check whether the setup was correct:
+```
+java -version
+javac -version
 echo $JAVA_HOME
+echo $JRE_HOME
 ```
 
 __3. Install Apache on the server and configure it as a proxy to Jetty__
