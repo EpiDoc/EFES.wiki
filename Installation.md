@@ -1,9 +1,10 @@
-1. Check that you have Java 7 or 8 (sometimes referred to also as '1.7' and '1.8') and a Java Development Kit (JDK) on your machine (e.g. following both 'Option 1' and 'Option 2' procedures that are explained [here](https://phoenixnap.com/kb/check-java-version-on-mac-windows), including the final step related to javac). If not, download and install the JDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html.
+1. Ensure that you have Java 7 or 8 (sometimes referred to also as '1.7' and '1.8') and a Java Development Kit (JDK) on your machine, e.g. following [these instructions](https://www.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line) for Windows (method 1 or 2) or [these](https://phoenixnap.com/kb/check-java-version-mac) for MacOS (option 1), including the final step on javac.
+<br/>If not, download and install the JDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html. Of the many versions available, choose one compatible with your operating system (in most cases, the one labelled “x64 Installer” for Windows or “x64 DMG Installer” for MacOS).
 2. Get the EFES software: either download the ZIP from https://github.com/EpiDoc/EFES/archive/master.zip or clone from Github (or from your own [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) of the repository) if you have an account already.
 3. If you downloaded the ZIP file, [unzip it](https://www.hostinger.com/tutorials/how-to-unzip-files) in a directory of your choosing (e.g. on your Desktop), changing the folder name from 'EFES-master' to 'EFES'. See below on including **EpiDoc Stylesheets** in your EFES install.
 4. Open up your Command prompt/Terminal:
     1. Windows: in the search box in the Start menu type: **cmd**
-    2. GNU/Linux or Mac OS X: in the search box in the Menu bar on top type: **terminal**
+    2. GNU/Linux or MacOS: in the search box in the Menu bar on top type: **terminal**
 
 5. Start the EFES build process, navigating to your EFES folder (a) and then running a script that will start Jetty, a lightweight web server that is pre-configured to run all EFES components (b):
     1. Windows: 
@@ -11,7 +12,7 @@
         2. type the following command and then press Enter: **build.bat**
         <br><br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_Windows_build.PNG)<br>
     
-    1. GNU/Linux or Mac OS X: 
+    1. GNU/Linux or MacOS: 
         1. navigate to your EFES folder typing the following command and then pressing Enter: **cd Desktop/EFES**
         2. type the following command and then press Enter: **sh build.sh**
        <br><br>![](https://github.com/EpiDoc/EFES/blob/gh-pages/images/EFES_build_Mac.png) <br>
