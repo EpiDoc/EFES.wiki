@@ -93,3 +93,8 @@ Here is a short description of each attribute's purpose and possible values:
 # Date slider
 
 The date slider can be customised by modifying the HTML markup in `webapps/ROOT/assets/templates/search.xml`, particularly the attribute values on the div#date-slider-widget. `data-range-min` and `data-range-max` specify the bounds of the slider, while `data-value-min` and `data-value-max` specify the initial values of the slider. `data-step` specifies the increments of each slider handle, while `data-label-prefix` and `data-label-suffix` provide the text that goes before and after the label's indication of the current values.
+
+# Text search
+To ignore diacritics in the text search:
+* download [this](https://repo1.maven.org/maven2/org/apache/lucene/lucene-analyzers-icu/4.3.1/lucene-analyzers-icu-4.3.1.jar) and [this](https://repo1.maven.org/maven2/com/ibm/icu/icu4j/51.1/icu4j-51.1.jar) JAR files and save them in `webapps/solr/WEB-INF/lib`
+* in `webapps/solr/conf/schema.xml`, add `<filter class="org.apache.lucene.analysis.icu.ICUFoldingFilterFactory"/>` after `<tokenizer>` in all the relevant `<fieldType>` elements, e.g. `<fieldType name="text_general">` and `<fieldType name="text_general_rev">`
