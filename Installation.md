@@ -38,3 +38,6 @@
 * If the Terminal returns error messages concerning authorisation problems, type the following command in the Terminal and then press Enter: **chmod +x build.sh**
 * If the Terminal returns error messages concerning Java, go back to step 1 and ensure that you have installed the correct Java/JDK version.
 * Sometimes to apply changes it is needed to emtpy the browser cache, or to stop and restart EFES from the Terminal.
+* To uninstall a different version of Java (e.g. 23): 
+  * Windows: https://www.java.com/en/download/help/uninstall_java.html
+  * MacOS: in the Terminal type `/usr/libexec/java_home -V` and press Enter; copy the shown path; in the Terminal type `sudo rm -rf` followed by the previously shown path (e.g. `sudo rm -rf /Library/Java/JavaVirtualMachines/jdk23.0.2.jdk` or `sudo rm -rf /Library/Java/JavaVirtualMachines/jdk23.0.2.jdk/Contents/Home`) and press Enter; insert computer password when prompted and then press Enter again (even if nothing appears in the Terminal when typing the password)
